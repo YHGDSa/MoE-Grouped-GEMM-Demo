@@ -1,0 +1,10 @@
+# Tested with Python 3.10.20, PyTorch 2.11.0+cu130, Triton 3.6.0.
+# Install the PyTorch build that matches your local CUDA runtime first.
+torch>=2.11
+triton-windows>=3.6; sys_platform == "win32"
+triton>=3.6; sys_platform != "win32"
+pytest>=9.2
+transformers==4.40.2
+safetensors==0.8.0
+tokenizers==0.19.1
+huggingface-hub==0.36.2

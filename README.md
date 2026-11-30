@@ -1,4 +1,39 @@
-[README.md](https://github.com/user-attachments/files/35605099/README.md)
+# MoE Stage 2 — 代码与验证数据公开导出
+
+第二阶段已交付：366项回归通过、8组真实权重正确性通过。默认PyTorch参考保持不变；通用候选F/D显式选择，Qwen BF16单层默认BM32，BM16为混合结果实验，E负结果保留。
+
+## 仓库内容与快速开始
+
+- `moe_stage1/`：源码、测试、报告、原始计时、trace及12份输入工件（不含模型权重）。
+- `supervisor_evidence/`：复核记录、审计和模型来源元数据。
+- `PUBLIC_MANIFEST.json`：本公开导出的权威文件清单；`EXPORT_CHANGES.json`保留源hash与导出hash。
+- `stage2_delivery/`与历史manifest保留作来源证据，旧hash针对原始冻结版本，不能当作脱敏后文件hash。原始本机冻结交付未被修改。
+
+先准备CUDA PyTorch环境；验证环境为Windows/RTX4060、Python3.10、PyTorch2.11.0+cu130。随后：
+
+```powershell
+python -m pip install -r requirements-public.txt
+python -m pytest moe_stage1 -q --tb=short -p no:cacheprovider
+python moe_stage1/offline_selfcheck.py --manifest-only
+```
+
+模型验证额外需要约3.725GiB第一shard，未包含在GitHub包中。获取脚本仅下载固定revision第一shard和必要小文件并校验SHA256：
+
+```powershell
+python moe_stage1/fetch_qwen.py
+python moe_stage1/offline_selfcheck.py --output selfcheck-new.json
+```
+
+后一命令离线核对公开清单、回归与真实层；需要已经准备好的权重缓存，缺少时失败，不自动联网。`--output`只新建文件，避免覆盖已有证据。Linux未做本项目验收；requirements使用平台标记选择Triton包，不代表Linux已验证。
+
+性能复跑不是自检的一部分。请在工作副本中运行，先归档旧结果；不要覆盖本包的原始数据。代码中的形状/精度、F/D及BM边界与原交付一致，仅路径适配和隐私元数据做了公开导出处理。
+
+本包不包含4GB模型分片、虚拟环境、HF/Triton缓存或历史zip。不要把导出包当作新的性能实验，也不要将不同阶段加速比相乘。第三方来源见THIRD_PARTY_NOTICES.md；发布者需自行确定仓库许可证。
+
+---
+
+## 原交付说明（本机路径已脱敏，历史命令以环境占位符展示）
+
 # MoE：PyTorch 参考与显式 Triton 推理候选
 
 阶段状态：**第二阶段交付完成（2026-11-30）**。最终算法回归 **366 passed / 0 failed**。默认入口仍为 **PyTorch Permute参考**；Qwen单层默认BM32。BM16仅为显式实验选择，不按T或投影自动分派。历史**消融A是原routing + Triton FFN基线**，不是默认PyTorch参考。本项目交付CUDA推理单层组件，不是完整大模型引擎或训练后端；本阶段停止调参。
@@ -40,14 +75,14 @@ F 整数构建支持一维 CUDA int32/int64 可信合法 IDs 和正 stride；输
 
 ## 已验证环境与使用
 
-RTX 4060 8GB，Windows WDDM，驱动验收版本 617.42；Python 3.10.20 / `E:/Anaconda/envs/pytorch/python.exe`；PyTorch 2.11.0+cu130；triton-windows 3.6.0.post26（导入版本3.6.0）。使用现有环境，无需为文档整理重新安装。测试脚本复用项目 `.venv` 中的纯 Python pytest；不把其中 torch 用作 GPU 环境。
+RTX 4060 8GB，Windows WDDM，驱动验收版本 617.42；Python 3.10.20 / `<BASE_PYTHON_ENV>/python.exe`；PyTorch 2.11.0+cu130；triton-windows 3.6.0.post26（导入版本3.6.0）。使用现有环境，无需为文档整理重新安装。测试脚本复用项目 `.venv` 中的纯 Python pytest；不把其中 torch 用作 GPU 环境。
 
 以下命令从项目根目录执行：
 
 ```powershell
-$env:TRITON_CACHE_DIR='D:/Agentswork/Codex/AI_infra_MOE/.triton-cache'
-E:/Anaconda/envs/pytorch/python.exe moe_stage1/candidate_demo.py
-E:/Anaconda/envs/pytorch/python.exe moe_stage1/run_tests.py moe_stage1 -q --tb=short
+$env:TRITON_CACHE_DIR='./.triton-cache'
+<BASE_PYTHON_ENV>/python.exe moe_stage1/candidate_demo.py
+<BASE_PYTHON_ENV>/python.exe moe_stage1/run_tests.py moe_stage1 -q --tb=short
 ```
 
 demo 演示 opt-in 调用及诊断，不改变 `MoELayer` 默认 dispatch。`run_round7.py` 顺序启动三个独立进程，生成真实 router/uncontrolled 和指定注入 Zipf 行；重跑会写 round7_results，验收历史证据应先另存，不能覆盖 Supervisor SHA256 快照。Triton 首次编译需要正常本机编译器执行权限，Codex 沙箱内可能触发 DLL 加载限制。

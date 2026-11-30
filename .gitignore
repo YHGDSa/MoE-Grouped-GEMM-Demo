@@ -8,28 +8,3 @@ __pycache__/
 *.partial
 *.zip
 selfcheck-new.json
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.venv/
-.venv-qwen/
-
-# Model weights, caches, and generated inputs
-.models/
-.hf-cache/
-.triton-cache/
-*.safetensors
-*.partial
-
-# Generated benchmark and profiling outputs
-round7_results/
-qwen_results/
-qwen_profile_results/
-bm_results/
-
-# Local editor / OS files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db

@@ -1,0 +1,162 @@
+[
+  {
+    "case": "1024_float16_uniform",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  },
+  {
+    "case": "1024_float16_zipf",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  },
+  {
+    "case": "1024_bfloat16_uniform",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  },
+  {
+    "case": "1024_bfloat16_zipf",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  },
+  {
+    "case": "128_float16_uniform",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  },
+  {
+    "case": "128_float16_zipf",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  },
+  {
+    "case": "128_bfloat16_uniform",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  },
+  {
+    "case": "128_bfloat16_zipf",
+    "trace_counts": {
+      "A": {
+        "aten::index_put_": 3,
+        "aten::item": 9,
+        "cudaStreamSynchronize": 12
+      },
+      "C": {
+        "aten::index_put_": 3,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      },
+      "D": {
+        "aten::index_put_": 0,
+        "aten::item": 0,
+        "cudaStreamSynchronize": 0
+      }
+    }
+  }
+]

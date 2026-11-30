@@ -12,18 +12,4 @@
     "huggingface-hub": "0.36.2",
     "pytest": "9.2.0"
   }
-}{
-  "python": "3.10.20",
-  "interpreter": ".venv-qwen\\Scripts\\python.exe",
-  "base_environment": "E:/Anaconda/envs/pytorch",
-  "system_site_packages": true,
-  "versions": {
-    "torch": "2.11.0+cu130",
-    "triton-windows": "3.6.0.post26",
-    "transformers": "4.40.2",
-    "safetensors": "0.8.0",
-    "tokenizers": "0.19.1",
-    "huggingface-hub": "0.36.2",
-    "pytest": "9.2.0"
-  }
 }

@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35605099/README.md)
 # MoE：PyTorch 参考与显式 Triton 推理候选
 
 阶段状态：**第二阶段交付完成（2026-11-30）**。最终算法回归 **366 passed / 0 failed**。默认入口仍为 **PyTorch Permute参考**；Qwen单层默认BM32。BM16仅为显式实验选择，不按T或投影自动分派。历史**消融A是原routing + Triton FFN基线**，不是默认PyTorch参考。本项目交付CUDA推理单层组件，不是完整大模型引擎或训练后端；本阶段停止调参。

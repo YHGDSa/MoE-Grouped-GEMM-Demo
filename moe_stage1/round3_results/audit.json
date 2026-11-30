@@ -1,0 +1,210 @@
+[
+  {
+    "case": "float16_uniform",
+    "variant": "A",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "float16_uniform",
+    "variant": "A",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "float16_uniform",
+    "variant": "B",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "float16_uniform",
+    "variant": "B",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "float16_uniform",
+    "variant": "C",
+    "scope": "production_layer_",
+    "counts": {}
+  },
+  {
+    "case": "float16_uniform",
+    "variant": "C",
+    "scope": "isolated_layout_",
+    "counts": {}
+  },
+  {
+    "case": "float16_zipf",
+    "variant": "A",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "float16_zipf",
+    "variant": "A",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "float16_zipf",
+    "variant": "B",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "float16_zipf",
+    "variant": "B",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "float16_zipf",
+    "variant": "C",
+    "scope": "production_layer_",
+    "counts": {}
+  },
+  {
+    "case": "float16_zipf",
+    "variant": "C",
+    "scope": "isolated_layout_",
+    "counts": {}
+  },
+  {
+    "case": "bfloat16_uniform",
+    "variant": "A",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "bfloat16_uniform",
+    "variant": "A",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "bfloat16_uniform",
+    "variant": "B",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "bfloat16_uniform",
+    "variant": "B",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "bfloat16_uniform",
+    "variant": "C",
+    "scope": "production_layer_",
+    "counts": {}
+  },
+  {
+    "case": "bfloat16_uniform",
+    "variant": "C",
+    "scope": "isolated_layout_",
+    "counts": {}
+  },
+  {
+    "case": "bfloat16_zipf",
+    "variant": "A",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "bfloat16_zipf",
+    "variant": "A",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    }
+  },
+  {
+    "case": "bfloat16_zipf",
+    "variant": "B",
+    "scope": "production_layer_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "bfloat16_zipf",
+    "variant": "B",
+    "scope": "isolated_layout_",
+    "counts": {
+      "aten::item": 3,
+      "aten::_local_scalar_dense": 3,
+      "cudaStreamSynchronize": 6
+    }
+  },
+  {
+    "case": "bfloat16_zipf",
+    "variant": "C",
+    "scope": "production_layer_",
+    "counts": {}
+  },
+  {
+    "case": "bfloat16_zipf",
+    "variant": "C",
+    "scope": "isolated_layout_",
+    "counts": {}
+  }
+]

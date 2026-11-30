@@ -1,0 +1,86 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  cudaDeviceSynchronize        67.19%      13.215ms        67.19%      13.215ms       6.607ms       0.000us         0.00%       0.000us       0.000us             2  
+                                Activity Buffer Request         4.41%     867.000us         4.41%     867.000us     867.000us       8.000us         0.05%       8.000us       8.000us             1  
+                                       cudaLaunchKernel         3.18%     626.400us         3.18%     626.400us       7.200us       0.000us         0.00%       0.000us       0.000us            87  
+                                         cuLaunchKernel         2.20%     431.900us         2.20%     431.900us     143.967us       0.000us         0.00%       0.000us       0.000us             3  
+                                               aten::mm         2.14%     420.889us        11.37%       2.236ms     149.046us       1.092ms         6.82%       1.100ms      73.340us            15  
+                                   instrumented_adapter         2.13%     418.294us        32.81%       6.453ms       2.151ms       0.000us         0.00%       1.523ms     507.759us             3  
+                                        cudaMemsetAsync         1.71%     336.900us         1.71%     336.900us      56.150us       0.000us         0.00%       0.000us       0.000us             6  
+                                          router_matmul         1.70%     333.399us         9.37%       1.842ms     614.064us       0.000us         0.00%      30.560us      10.187us             3  
+                                          shared_expert         1.10%     215.599us         5.72%       1.124ms     374.798us       0.000us         0.00%       1.086ms     361.858us             3  
+                                            expert_gate         1.09%     214.799us         1.30%     254.799us      84.933us       0.000us         0.00%       0.000us       0.000us             3  
+                                         counts_offsets         1.02%     201.100us         1.21%     238.700us      79.567us       0.000us         0.00%       0.000us       0.000us             3  
+                                     aten::index_select         0.67%     132.000us         2.22%     435.800us      36.317us       0.000us         0.00%      36.417us       3.035us            12  
+                                           aten::gather         0.56%     109.600us         1.13%     223.100us      18.592us      36.417us         0.23%      36.417us       3.035us            12  
+                                              expert_up         0.55%     108.898us         0.71%     140.298us      46.766us       0.000us         0.00%       0.000us       0.000us             3  
+                                            aten::empty         0.54%     106.400us         0.54%     106.400us       2.728us       0.000us         0.00%       0.000us       0.000us            39  
+                                         weighted_merge         0.53%     104.199us         2.30%     452.198us     150.733us       0.000us         0.00%     194.850us      64.950us             3  
+                                            expert_down         0.53%     103.599us         0.66%     129.399us      43.133us       0.000us         0.00%       0.000us       0.000us             3  
+                                              aten::mul         0.50%      99.100us         0.88%     172.600us      14.383us      80.959us         0.51%      80.959us       6.747us            12  
+                                        shared_gate_mul         0.48%      94.799us         1.52%     298.099us      99.366us       0.000us         0.00%      26.496us       8.832us             3  
+                                                permute         0.48%      93.500us         1.69%     332.100us     110.700us       0.000us         0.00%      19.552us       6.517us             3  
+                                            aten::copy_         0.47%      92.498us         1.12%     221.098us      12.283us      21.315us         0.13%      21.315us       1.184us            18  
+                                 fp32_softmax_topk_cast         0.46%      91.400us         2.00%     393.399us     131.133us       0.000us         0.00%      41.315us      13.772us             3  
+                                       cuLaunchKernelEx         0.44%      85.800us         0.44%      85.800us       7.150us       0.000us         0.00%       0.000us       0.000us            12  
+                                            flat_tokens         0.41%      81.098us         1.48%     290.598us      96.866us       0.000us         0.00%       6.528us       2.176us             3  
+                                        cudaMemcpyAsync         0.37%      72.300us         0.37%      72.300us       8.033us       0.000us         0.00%       0.000us       0.000us             9  
+                                             aten::silu         0.31%      60.100us         0.63%     123.900us      20.650us      35.135us         0.22%      35.135us       5.856us             6  
+                                             aten::sort         0.28%      54.500us         1.15%     226.497us      75.499us      58.496us         0.37%      68.609us      22.870us             3  
+                                           aten::arange         0.28%      54.099us         1.03%     202.897us      16.908us       4.832us         0.03%       9.664us       0.805us            12  
+                                        expert_silu_mul         0.25%      50.100us         0.71%     139.100us      46.367us       0.000us         0.00%      39.999us      13.333us             3  
+                                      final_add_restore         0.25%      49.700us         0.53%     104.600us      34.867us       0.000us         0.00%       9.792us       3.264us             3  
+                                           aten::linear         0.25%      49.600us        12.25%       2.409ms     160.613us       0.000us         0.00%       1.100ms      73.340us            15  
+                                             aten::topk         0.24%      46.900us         0.47%      93.100us      31.033us      27.969us         0.17%      27.969us       9.323us             3  
+                                             aten::view         0.24%      46.500us         0.24%      46.500us       1.550us       0.000us         0.00%       0.000us       0.000us            30  
+                                                aten::t         0.23%      44.400us         0.47%      92.800us       6.187us       0.000us         0.00%       0.000us       0.000us            15  
+                                            stable_sort         0.20%      38.900us         1.39%     273.097us      91.032us       0.000us         0.00%      68.609us      22.870us             3  
+                                          aten::resize_         0.19%      37.599us         0.19%      37.599us       2.089us       0.000us         0.00%       0.000us       0.000us            18  
+                                        aten::transpose         0.19%      36.400us         0.25%      48.400us       3.227us       0.000us         0.00%       0.000us       0.000us            15  
+                                         aten::_to_copy         0.17%      34.000us         0.72%     140.899us      23.483us       0.000us         0.00%       9.506us       1.584us             6  
+                                           aten::matmul         0.16%      31.100us        11.53%       2.267ms     151.119us       0.000us         0.00%       1.100ms      73.340us            15  
+                                           aten::expand         0.15%      30.100us         0.19%      37.100us       2.473us       0.000us         0.00%       0.000us       0.000us            15  
+                                       aten::as_strided         0.15%      30.100us         0.15%      30.100us       0.502us       0.000us         0.00%       0.000us       0.000us            60  
+                                    aten::empty_strided         0.13%      26.400us         0.13%      26.400us       4.400us       0.000us         0.00%       0.000us       0.000us             6  
+                                          aten::sigmoid         0.13%      26.400us         0.22%      43.400us      14.467us       3.776us         0.02%       3.776us       1.259us             3  
+                                              aten::add         0.13%      25.200us         0.21%      41.800us      13.933us       9.792us         0.06%       9.792us       3.264us             3  
+                                aten::repeat_interleave         0.13%      24.700us         0.61%     120.900us      40.300us       0.000us         0.00%       4.064us       1.355us             3  
+                                       aten::index_add_         0.12%      23.800us         0.22%      42.400us      14.133us     136.513us         0.85%     136.513us      45.504us             3  
+                                         aten::_softmax         0.12%      23.200us         0.20%      39.100us      13.033us       3.840us         0.02%       3.840us       1.280us             3  
+                                          aten::reshape         0.11%      22.600us         0.28%      54.700us       4.558us       0.000us         0.00%       0.000us       0.000us            12  
+                                        aten::unsqueeze         0.11%      21.300us         0.13%      24.800us       4.133us       0.000us         0.00%       0.000us       0.000us             6  
+                                          aten::softmax         0.09%      17.100us         0.79%     154.699us      51.566us       0.000us         0.00%       9.984us       3.328us             3  
+          cudaOccupancyMaxActiveBlocksPerMultiprocessor         0.07%      14.400us         0.07%      14.400us       1.600us       0.000us         0.00%       0.000us       0.000us             9  
+                                            aten::zeros         0.06%      12.699us         0.29%      56.899us      18.966us       0.000us         0.00%       4.128us       1.376us             3  
+                                            aten::fill_         0.06%      12.200us         0.15%      28.800us       9.600us       4.128us         0.03%       4.128us       1.376us             3  
+                                               aten::to         0.06%      11.800us         0.78%     152.699us      25.450us       0.000us         0.00%       9.506us       1.584us             6  
+                                            aten::clone         0.05%      10.700us         0.32%      62.500us      20.833us       0.000us         0.00%       4.064us       1.355us             3  
+                                  cudaFuncGetAttributes         0.04%       8.400us         0.04%       8.400us       2.800us       0.000us         0.00%       0.000us       0.000us             3  
+                                          aten::argsort         0.04%       7.700us         1.19%     234.197us      78.066us       0.000us         0.00%      68.609us      22.870us             3  
+                                            aten::zero_         0.04%       7.100us         0.18%      35.900us      11.967us       0.000us         0.00%       4.128us       1.376us             3  
+cudaOccupancyMaxActiveBlocksPerMultiprocessorWithFla...         0.03%       6.300us         0.03%       6.300us       0.262us       0.000us         0.00%       0.000us       0.000us            24  
+                                          aten::flatten         0.03%       5.800us         0.05%       9.500us       1.583us       0.000us         0.00%       0.000us       0.000us             6  
+                                       aten::empty_like         0.03%       5.200us         0.07%      14.000us       4.667us       0.000us         0.00%       0.000us       0.000us             3  
+                                 cudaDeviceGetAttribute         0.02%       4.800us         0.02%       4.800us       0.320us       0.000us         0.00%       0.000us       0.000us            15  
+                                          router_matmul         0.00%       0.000us         0.00%       0.000us       0.000us      26.272us         0.16%      26.272us       8.757us             3  
+_ZN7cutlass7Kernel2I68cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us      18.304us         0.11%      18.304us       6.101us             3  
+_ZN8cublasLt19splitKreduce_kernelILi32ELi16Ei13__nv_...         0.00%       0.000us         0.00%       0.000us       0.000us      21.184us         0.13%      21.184us       3.531us             6  
+                                 fp32_softmax_topk_cast         0.00%       0.000us         0.00%       0.000us       0.000us      56.322us         0.35%      56.322us      18.774us             3  
+_ZN2at6native27unrolled_elementwise_kernelIZZZNS0_23...         0.00%       0.000us         0.00%       0.000us       0.000us       6.144us         0.04%       6.144us       2.048us             3  
+_ZN43_GLOBAL__N__c5dc35cd_10_SoftMax_cu_0af7be2120so...         0.00%       0.000us         0.00%       0.000us       0.000us       3.840us         0.02%       3.840us       1.280us             3  
+_ZN2at6native6sbtopk10gatherTopKIfjLi2ELb0EEEvNS_4cu...         0.00%       0.000us         0.00%       0.000us       0.000us      16.961us         0.11%      16.961us       5.654us             3  
+_ZN2at6native20bitonicSortKVInPlaceILi2ELin1ELi16ELi...         0.00%       0.000us         0.00%       0.000us       0.000us      11.008us         0.07%      11.008us       3.669us             3  
+_ZN2at6native29vectorized_elementwise_kernelILi4EZNS...         0.00%       0.000us         0.00%       0.000us       0.000us       3.362us         0.02%       3.362us       1.121us             3  
+                                            flat_tokens         0.00%       0.000us         0.00%       0.000us       0.000us      38.368us         0.24%      38.368us      12.789us             3  
+_ZN50_GLOBAL__N__2530b397_17_RangeFactories_cu_4cc9e...         0.00%       0.000us         0.00%       0.000us       0.000us       4.832us         0.03%       4.832us       0.805us             6  
+_ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22g...         0.00%       0.000us         0.00%       0.000us       0.000us       4.064us         0.03%       4.064us       1.355us             3  
+                                                 _build         0.00%       0.000us         0.00%       0.000us       0.000us       3.745us         0.02%       3.745us       1.248us             3  
+                                         counts_offsets         0.00%       0.000us         0.00%       0.000us       0.000us       3.745us         0.02%       3.745us       1.248us             3  
+                                            stable_sort         0.00%       0.000us         0.00%       0.000us       0.000us      83.520us         0.52%      83.520us      27.840us             3  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       7.745us         0.05%       7.745us       0.861us             9  
+_ZN2at6native18radixSortKVInPlaceILin2ELin1ELi32ELi3...         0.00%       0.000us         0.00%       0.000us       0.000us      58.496us         0.37%      58.496us      19.499us             3  
+                                                permute         0.00%       0.000us         0.00%       0.000us       0.000us      23.168us         0.14%      23.168us       7.723us             3  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 19.668ms
+Self CUDA time total: 16.008ms

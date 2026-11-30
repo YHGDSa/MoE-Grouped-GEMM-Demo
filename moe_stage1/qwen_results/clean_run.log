@@ -1,0 +1,16 @@
+<BASE_PYTHON_ENV>\lib\site-packages\triton\windows_utils.py:405: UserWarning: Failed to find CUDA.
+  warnings.warn("Failed to find CUDA.")
+195 real BF16 tensors verified 1107546112 655904768
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+real prefix generated 1
+real prefix generated 128
+real prefix generated 1024
+real prefix generated 1025
+1 real_weights/synthetic_hidden backend F passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 9.7717, 'adapter': 1.0101}
+1 real_weights/real_prefix_hidden backend F passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 9.7764, 'adapter': 0.9694}
+128 real_weights/synthetic_hidden backend F passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 15.2708, 'adapter': 7.0324}
+128 real_weights/real_prefix_hidden backend F passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 13.8762, 'adapter': 5.7572}
+1024 real_weights/synthetic_hidden backend F passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 18.3012, 'adapter': 14.2676}
+1024 real_weights/real_prefix_hidden backend F passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 17.4615, 'adapter': 11.584}
+1025 real_weights/synthetic_hidden backend D passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 17.9817, 'adapter': 15.0508}
+1025 real_weights/real_prefix_hidden backend D passed True violations {'logits': 0, 'probabilities': 0, 'weights_fp32': 0, 'weights': 0, 'experts_sorted': 0, 'routed': 0, 'shared_raw': 0, 'shared_gate': 0, 'shared': 0, 'output': 0, 'normal_forward': 0, 'reference_diagnostic_vs_official': 0} latency {'official': 17.8107, 'adapter': 12.267}

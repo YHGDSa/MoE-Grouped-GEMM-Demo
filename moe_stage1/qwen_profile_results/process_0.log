@@ -1,0 +1,9 @@
+<BASE_PYTHON_ENV>\lib\site-packages\triton\windows_utils.py:405: UserWarning: Failed to find CUDA.
+  warnings.warn("Failed to find CUDA.")
+normal 0 1
+normal 0 128
+normal 0 1024
+<BASE_PYTHON_ENV>\lib\site-packages\torch\profiler\profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+profile 128
+profile 1024

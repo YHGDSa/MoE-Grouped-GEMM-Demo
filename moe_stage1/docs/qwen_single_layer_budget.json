@@ -1,0 +1,87 @@
+{
+  "model": "Qwen/Qwen1.5-MoE-A2.7B",
+  "revision": "9f55e3d9d56a29aeac19d3d38329e58e63d38f61",
+  "scope": "one SparseMoeBlock only; BF16/FP16 2 bytes; no attention/residual/KV",
+  "dimensions": {
+    "H": 2048,
+    "I": 1408,
+    "E": 60,
+    "shared_I": 5632,
+    "K": 4
+  },
+  "parameters": {
+    "routed": 519045120,
+    "shared": 34603008,
+    "router": 122880,
+    "shared_gate": 2048
+  },
+  "weight_bytes": {
+    "routed": 1038090240,
+    "shared": 69206016,
+    "router": 245760,
+    "shared_gate": 4096
+  },
+  "weight_MiB": 1056.23828125,
+  "cases": [
+    {
+      "T": 128,
+      "N": 512,
+      "backend": "F",
+      "buffers_bytes": {
+        "input": 524288,
+        "permuted": 2097152,
+        "gate_up_activation_silu_temp": 5767168,
+        "ffn_output": 2097152,
+        "weighted_output": 2097152,
+        "routed_output": 524288,
+        "shared_four_intermediates": 5767168,
+        "shared_outputs_final": 2097152,
+        "router_logits_probs_allowance": 92160,
+        "routing_workspace_allowance": 8388608
+      },
+      "activation_envelope_MiB": 28.087890625,
+      "shared_weight_budget_MiB": 3160.4140625,
+      "duplicate_routed_budget_MiB": 4150.4140625
+    },
+    {
+      "T": 1024,
+      "N": 4096,
+      "backend": "F",
+      "buffers_bytes": {
+        "input": 4194304,
+        "permuted": 16777216,
+        "gate_up_activation_silu_temp": 46137344,
+        "ffn_output": 16777216,
+        "weighted_output": 16777216,
+        "routed_output": 4194304,
+        "shared_four_intermediates": 46137344,
+        "shared_outputs_final": 16777216,
+        "router_logits_probs_allowance": 737280,
+        "routing_workspace_allowance": 8388608
+      },
+      "activation_envelope_MiB": 168.703125,
+      "shared_weight_budget_MiB": 3441.64453125,
+      "duplicate_routed_budget_MiB": 4431.64453125
+    },
+    {
+      "T": 1025,
+      "N": 4100,
+      "backend": "D",
+      "buffers_bytes": {
+        "input": 4198400,
+        "permuted": 16793600,
+        "gate_up_activation_silu_temp": 46182400,
+        "ffn_output": 16793600,
+        "weighted_output": 16793600,
+        "routed_output": 4198400,
+        "shared_four_intermediates": 46182400,
+        "shared_outputs_final": 16793600,
+        "router_logits_probs_allowance": 738000,
+        "routing_workspace_allowance": 8388608
+      },
+      "activation_envelope_MiB": 168.8600616455078,
+      "shared_weight_budget_MiB": 3441.9584045410156,
+      "duplicate_routed_budget_MiB": 4431.958404541016
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<BASE_PYTHON_ENV>\lib\site-packages\triton\windows_utils.py:405: UserWarning: Failed to find CUDA.
+  warnings.warn("Failed to find CUDA.")
+2 measured 1
+2 measured 128
+2 measured 1024

@@ -1,0 +1,10 @@
+<BASE_PYTHON_ENV>\lib\site-packages\triton\windows_utils.py:405: UserWarning: Failed to find CUDA.
+  warnings.warn("Failed to find CUDA.")
+1 real_weights/synthetic_hidden validation peak MiB 1064.544921875 1078.0
+1 real_weights/real_prefix_hidden validation peak MiB 1064.544921875 1078.0
+128 real_weights/synthetic_hidden validation peak MiB 1086.923828125 1104.0
+128 real_weights/real_prefix_hidden validation peak MiB 1086.923828125 1104.0
+1024 real_weights/synthetic_hidden validation peak MiB 1241.830078125 1248.0
+1024 real_weights/real_prefix_hidden validation peak MiB 1241.830078125 1250.0
+1025 real_weights/synthetic_hidden validation peak MiB 1241.9775390625 1284.0
+1025 real_weights/real_prefix_hidden validation peak MiB 1241.9775390625 1286.0

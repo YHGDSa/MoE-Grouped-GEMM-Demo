@@ -1,0 +1,13 @@
+{
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "./.venv-qwen/Scripts/python.exe",
+  "prefix": "./.venv-qwen",
+  "torch": "2.11.0+cu130",
+  "torch_source": "<BASE_PYTHON_ENV>\\lib\\site-packages\\torch\\__init__.py",
+  "transformers": "4.40.2",
+  "safetensors": "0.8.0",
+  "tokenizers": "0.19.1",
+  "huggingface_hub": "0.36.2",
+  "reference_source": "./.venv-qwen/lib/site-packages/transformers/models/qwen2_moe/modeling_qwen2_moe.py",
+  "reference_sha256": "b4eadaf6026de8ea0dd17f86b4c83e5024663fcba676e276f643c5547c85db6d"
+}

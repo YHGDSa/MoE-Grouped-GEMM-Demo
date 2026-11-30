@@ -1,0 +1,186 @@
+{
+  "scope": "memory-only: normal outputs plus both diagnostic tensor sets retained",
+  "sharing": {
+    "scheme": "one packed GPU copy, original expert Parameters are slice views",
+    "alias_checks": 180,
+    "all_shared": true
+  },
+  "cases": [
+    {
+      "T": 1,
+      "label": "real_weights/synthetic_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1116069888,
+        "reserved": 1130364928,
+        "peak_allocated": 1116069888,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3128, 4829"
+      },
+      "after": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1116169216,
+        "reserved": 1130364928,
+        "peak_allocated": 1116256256,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3128, 4829"
+      }
+    },
+    {
+      "T": 1,
+      "label": "real_weights/real_prefix_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1116069888,
+        "reserved": 1130364928,
+        "peak_allocated": 1116069888,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3128, 4829"
+      },
+      "after": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1116169216,
+        "reserved": 1130364928,
+        "peak_allocated": 1116256256,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3128, 4829"
+      }
+    },
+    {
+      "T": 128,
+      "label": "real_weights/synthetic_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1116590080,
+        "reserved": 1130364928,
+        "peak_allocated": 1116590080,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3128, 4829"
+      },
+      "after": {
+        "free": 6262095872,
+        "total": 8585216000,
+        "allocated": 1129058304,
+        "reserved": 1157627904,
+        "peak_allocated": 1139722240,
+        "peak_reserved": 1157627904,
+        "nvidia_smi": "3154, 4803"
+      }
+    },
+    {
+      "T": 128,
+      "label": "real_weights/real_prefix_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1116590080,
+        "reserved": 1130364928,
+        "peak_allocated": 1116590080,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3128, 4829"
+      },
+      "after": {
+        "free": 6262095872,
+        "total": 8585216000,
+        "allocated": 1129058304,
+        "reserved": 1157627904,
+        "peak_allocated": 1139722240,
+        "peak_reserved": 1157627904,
+        "nvidia_smi": "3154, 4803"
+      }
+    },
+    {
+      "T": 1024,
+      "label": "real_weights/synthetic_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1120260096,
+        "reserved": 1130364928,
+        "peak_allocated": 1120260096,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3128, 4829"
+      },
+      "after": {
+        "free": 6111100928,
+        "total": 8585216000,
+        "allocated": 1213703168,
+        "reserved": 1308622848,
+        "peak_allocated": 1302153216,
+        "peak_reserved": 1308622848,
+        "nvidia_smi": "3295, 4662"
+      }
+    },
+    {
+      "T": 1024,
+      "label": "real_weights/real_prefix_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1120260096,
+        "reserved": 1130364928,
+        "peak_allocated": 1120260096,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3121, 4836"
+      },
+      "after": {
+        "free": 6109003776,
+        "total": 8585216000,
+        "allocated": 1213703168,
+        "reserved": 1310720000,
+        "peak_allocated": 1302153216,
+        "peak_reserved": 1310720000,
+        "nvidia_smi": "3293, 4664"
+      }
+    },
+    {
+      "T": 1025,
+      "label": "real_weights/synthetic_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1120264192,
+        "reserved": 1130364928,
+        "peak_allocated": 1120264192,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3121, 4836"
+      },
+      "after": {
+        "free": 6073352192,
+        "total": 8585216000,
+        "allocated": 1213805568,
+        "reserved": 1346371584,
+        "peak_allocated": 1302307840,
+        "peak_reserved": 1346371584,
+        "nvidia_smi": "3327, 4630"
+      }
+    },
+    {
+      "T": 1025,
+      "label": "real_weights/real_prefix_hidden",
+      "before": {
+        "free": 6289358848,
+        "total": 8585216000,
+        "allocated": 1120264192,
+        "reserved": 1130364928,
+        "peak_allocated": 1120264192,
+        "peak_reserved": 1130364928,
+        "nvidia_smi": "3121, 4836"
+      },
+      "after": {
+        "free": 6071255040,
+        "total": 8585216000,
+        "allocated": 1213805568,
+        "reserved": 1348468736,
+        "peak_allocated": 1302307840,
+        "peak_reserved": 1348468736,
+        "nvidia_smi": "3329, 4628"
+      }
+    }
+  ]
+}

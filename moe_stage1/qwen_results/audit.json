@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "shard_verified": true,
+  "target_tensors": 195,
+  "packed_hashes_verified": true,
+  "prefix_artifacts_verified": 4,
+  "cases": 8,
+  "paired_samples": 1280,
+  "alias_checks": 180,
+  "memory_cases_verified": 8,
+  "regression": {
+    "passed": 357,
+    "failed": 0,
+    "elapsed_s": 8.02
+  },
+  "historical_manifest_entries": 51,
+  "historical_mismatches": [],
+  "full_model_comparison": false,
+  "clean_result": "results.json",
+  "initial_run_not_for_final_timing": "results_initial_last_case_overlapped_regression.json"
+}

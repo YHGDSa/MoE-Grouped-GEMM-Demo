@@ -1,0 +1,27 @@
+{
+  "accepted_manifest_sha256": "4bed2953b2405ae48d3d1e50cccc96d6ec254b6650d536ef716b3be7d688ceb3",
+  "manifest_entries": 51,
+  "mismatches": [],
+  "missing_document_links": [],
+  "budget_arithmetic_verified": true,
+  "production_code_changed": false,
+  "model_adapter_implemented": false,
+  "real_weights_downloaded": false,
+  "real_activations_validated": false,
+  "dependencies_present": {
+    "transformers": false,
+    "safetensors": false,
+    "huggingface_hub": false
+  },
+  "gpu_snapshot": {
+    "total_MiB": 8188,
+    "used_MiB": 2418,
+    "free_MiB": 5539
+  },
+  "new_files": [
+    "README.md",
+    "moe_stage1\\docs\\qwen_single_layer_plan.md",
+    "moe_stage1/docs/estimate_qwen_layer.py",
+    "moe_stage1/docs/qwen_single_layer_budget.json"
+  ]
+}

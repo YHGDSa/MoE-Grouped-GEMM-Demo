@@ -1,0 +1,774 @@
+{
+  "pids": [
+    23056,
+    50552,
+    52376
+  ],
+  "normal_paired_samples": 1440,
+  "branch_paired_samples": 320,
+  "stage_vectors": 80,
+  "normal": [
+    {
+      "T": 1,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "processes": [
+        {
+          "pid": 23056,
+          "medians": {
+            "official": {
+              "event_ms": 9.61192011833191,
+              "wall_ms": 9.639450001486694
+            },
+            "adapter": {
+              "event_ms": 0.9938639998435974,
+              "wall_ms": 1.0466750009072712
+            }
+          }
+        },
+        {
+          "pid": 50552,
+          "medians": {
+            "official": {
+              "event_ms": 9.444560050964355,
+              "wall_ms": 9.577750000971719
+            },
+            "adapter": {
+              "event_ms": 0.9504640102386475,
+              "wall_ms": 0.982850002401392
+            }
+          }
+        },
+        {
+          "pid": 52376,
+          "medians": {
+            "official": {
+              "event_ms": 10.057728052139282,
+              "wall_ms": 10.10139999925741
+            },
+            "adapter": {
+              "event_ms": 0.9578160047531128,
+              "wall_ms": 0.9980249997170176
+            }
+          }
+        }
+      ]
+    },
+    {
+      "T": 128,
+      "counts": [
+        0,
+        12,
+        0,
+        6,
+        20,
+        8,
+        0,
+        0,
+        0,
+        13,
+        6,
+        14,
+        5,
+        6,
+        10,
+        0,
+        17,
+        9,
+        18,
+        8,
+        6,
+        14,
+        0,
+        6,
+        6,
+        20,
+        6,
+        6,
+        11,
+        12,
+        8,
+        6,
+        6,
+        2,
+        6,
+        18,
+        0,
+        18,
+        16,
+        19,
+        0,
+        18,
+        0,
+        18,
+        13,
+        0,
+        0,
+        12,
+        19,
+        0,
+        12,
+        11,
+        10,
+        3,
+        12,
+        28,
+        0,
+        0,
+        6,
+        12
+      ],
+      "processes": [
+        {
+          "pid": 23056,
+          "medians": {
+            "official": {
+              "event_ms": 14.388247966766357,
+              "wall_ms": 14.418200000363868
+            },
+            "adapter": {
+              "event_ms": 5.6692880392074585,
+              "wall_ms": 5.758575000072597
+            }
+          }
+        },
+        {
+          "pid": 50552,
+          "medians": {
+            "official": {
+              "event_ms": 14.336488008499146,
+              "wall_ms": 14.449049998802366
+            },
+            "adapter": {
+              "event_ms": 6.014863967895508,
+              "wall_ms": 6.084875001761247
+            }
+          }
+        },
+        {
+          "pid": 52376,
+          "medians": {
+            "official": {
+              "event_ms": 14.553760051727295,
+              "wall_ms": 14.597224997487501
+            },
+            "adapter": {
+              "event_ms": 5.900384068489075,
+              "wall_ms": 6.091725001169834
+            }
+          }
+        }
+      ]
+    },
+    {
+      "T": 1024,
+      "counts": [
+        0,
+        97,
+        0,
+        29,
+        191,
+        50,
+        0,
+        0,
+        0,
+        105,
+        49,
+        138,
+        4,
+        49,
+        96,
+        10,
+        151,
+        51,
+        146,
+        50,
+        49,
+        99,
+        0,
+        50,
+        48,
+        150,
+        49,
+        49,
+        83,
+        109,
+        58,
+        30,
+        49,
+        77,
+        49,
+        150,
+        0,
+        146,
+        73,
+        167,
+        0,
+        145,
+        0,
+        147,
+        99,
+        0,
+        0,
+        96,
+        147,
+        0,
+        98,
+        96,
+        92,
+        2,
+        85,
+        242,
+        0,
+        0,
+        49,
+        97
+      ],
+      "processes": [
+        {
+          "pid": 23056,
+          "medians": {
+            "official": {
+              "event_ms": 18.176055908203125,
+              "wall_ms": 18.248574997414835
+            },
+            "adapter": {
+              "event_ms": 11.965896129608154,
+              "wall_ms": 12.048450000293087
+            }
+          }
+        },
+        {
+          "pid": 50552,
+          "medians": {
+            "official": {
+              "event_ms": 19.985975742340088,
+              "wall_ms": 20.05124999959662
+            },
+            "adapter": {
+              "event_ms": 11.930848121643066,
+              "wall_ms": 12.066174998835777
+            }
+          }
+        },
+        {
+          "pid": 52376,
+          "medians": {
+            "official": {
+              "event_ms": 17.645527362823486,
+              "wall_ms": 17.927124998095678
+            },
+            "adapter": {
+              "event_ms": 11.56280779838562,
+              "wall_ms": 11.861925000630436
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "traces": [
+    {
+      "T": 128,
+      "calls": 3,
+      "stages": [
+        {
+          "stage": "router_matmul",
+          "cpu_region_total_us": 1842.192,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 22.560000000000002,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 22.560000000000002,
+          "kernel_names": [
+            "_ZN7cutlass7Kernel2I68cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align2EEvNT_6ParamsE",
+            "_ZN8cublasLt19splitKreduce_kernelILi32ELi16Ei13__nv_bfloat16S1_fS1_Lb0ES1_S1_S1_Lb1ELb0ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT8_PT7_PT3_PKS3_SG_PKT9_S7_PSH_PvxPS3_PiSM_SM_SG_SG_SG_SG_SG_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "fp32_softmax_topk_cast",
+          "cpu_region_total_us": 393.399,
+          "launch_count": 15,
+          "kernel_count": 15,
+          "gpu_kernel_total_us": 41.315,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 41.315,
+          "kernel_names": [
+            "_ZN2at6native20bitonicSortKVInPlaceILi2ELin1ELi16ELi16EfxNS0_4GTOpIfLb1EEEjEEvNS_4cuda6detail10TensorInfoIT3_T6_EES8_S8_S8_NS6_IT4_S8_EES8_T5_",
+            "_ZN2at6native27unrolled_elementwise_kernelIZZZNS0_23direct_copy_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE1_clEvENKUlvE5_clEvEUlfE_St5arrayIPcLy2EELi4E23TrivialOffsetCalculatorILi1EjESB_NS0_6memory12LoadWithCastILi1EEENSC_13StoreWithCastILi1EEEEEviT_T0_T2_T3_T4_T5_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZNS0_25bfloat16_copy_kernel_cudaERNS_18TensorIteratorBaseEEUlfE_St5arrayIPcLy2EEEEviT0_T1_",
+            "_ZN2at6native6sbtopk10gatherTopKIfjLi2ELb0EEEvNS_4cuda6detail10TensorInfoIKT_T0_EES8_S8_bS8_S8_NS5_IS6_S8_EES8_NS5_IxS8_EES8_PS6_",
+            "_ZN43_GLOBAL__N__c5dc35cd_10_SoftMax_cu_0af7be2120softmax_warp_forwardIfffLi6ELb0ELb0EEEvPT0_PKT_iiiPKbib"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "flat_tokens",
+          "cpu_region_total_us": 290.598,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 6.5280000000000005,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 6.5280000000000005,
+          "kernel_names": [
+            "_ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastIZZZNS0_23direct_copy_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE1_clEvENKUlvE2_clEvEUlxE_EEvS4_RKT_EUliE_EEviT1_",
+            "_ZN50_GLOBAL__N__2530b397_17_RangeFactories_cu_4cc9e74429elementwise_kernel_with_indexIiZZZN2at6native15arange_cuda_outERKN3c106ScalarES6_S6_RNS1_6TensorEENKUlvE_clEvENKUlvE2_clEvEUlxE_EEvT_T0_PN15function_traitsISD_E11result_typeE"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "counts_offsets",
+          "cpu_region_total_us": 238.70000000000002,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 3.745,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 3.745,
+          "kernel_names": [
+            "_build"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "stable_sort",
+          "cpu_region_total_us": 273.097,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 60.864,
+          "gpu_transfer_total_us": 7.744999999999999,
+          "gpu_activity_total_us": 68.60899999999998,
+          "kernel_names": [
+            "_ZN2at6native18radixSortKVInPlaceILin2ELin1ELi32ELi32ExxjEEvNS_4cuda6detail10TensorInfoIT3_T5_EES6_S6_S6_NS4_IT4_S6_EES6_b",
+            "_ZN50_GLOBAL__N__2530b397_17_RangeFactories_cu_4cc9e74429elementwise_kernel_with_indexIiZZZN2at6native15arange_cuda_outERKN3c106ScalarES6_S6_RNS1_6TensorEENKUlvE_clEvENKUlvE2_clEvEUlxE_EEvT_T0_PN15function_traitsISD_E11result_typeE"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "permute",
+          "cpu_region_total_us": 332.1,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 19.552,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 19.552,
+          "kernel_names": [
+            "_ZN2at6native24vectorized_gather_kernelILi16ExEEvPcS2_PT0_ixxxxb",
+            "_ZN2at6native34_scatter_gather_elementwise_kernelILi128ELi8EZNS0_36_cuda_scatter_gather_internal_kernelILb0ENS0_10OpaqueTypeILi8EEExEclINS0_12TensorAssignEEEvRNS_14TensorIteratorExxxRKT_EUliE_EEviT1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_gate",
+          "cpu_region_total_us": 254.79899999999998,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 4281.846,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 4281.846,
+          "kernel_names": [
+            "_linear"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_up",
+          "cpu_region_total_us": 140.298,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 4167.189,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 4167.189,
+          "kernel_names": [
+            "_linear"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_silu_mul",
+          "cpu_region_total_us": 139.1,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 39.999,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 39.999,
+          "kernel_names": [
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_13BinaryFunctorIN3c108BFloat16ES4_S4_NS0_15binary_internal10MulFunctorIfEEEESt5arrayIPcLy3EEEEviT0_T1_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_62_GLOBAL__N__bd18916b_23_ActivationSiluKernel_cu_4a8018e4_1256411silu_kernelERNS_18TensorIteratorBaseEENKUlvE_clEvENKUlvE4_clEvEUlN3c108BFloat16EE_St5arrayIPcLy2EEEEviT0_T1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_down",
+          "cpu_region_total_us": 129.399,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 6040.254,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 6040.254,
+          "kernel_names": [
+            "_linear"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "weighted_merge",
+          "cpu_region_total_us": 452.198,
+          "launch_count": 15,
+          "kernel_count": 15,
+          "gpu_kernel_total_us": 194.85,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 194.85,
+          "kernel_names": [
+            "_ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastINS0_13BinaryFunctorIN3c108BFloat16ES5_S5_NS0_15binary_internal10MulFunctorIfEEEEEEvRNS_18TensorIteratorBaseERKT_EUliE_EEviT1_",
+            "_ZN2at6native19indexFuncLargeIndexIN3c108BFloat16ExjLi2ELi2ELin2ELb1ENS0_44_GLOBAL__N__516f300d_11_Indexing_cu_2a2c434e9ReduceAddEEEvNS_4cuda6detail10TensorInfoIT_T1_EENS8_IKS9_SA_EENS8_IKT0_SA_EEiiSA_SA_xxRKT6_S9_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_11FillFunctorIN3c108BFloat16EEESt5arrayIPcLy1EEEEviT0_T1_",
+            "_ZN2at6native34_scatter_gather_elementwise_kernelILi128ELi8EZNS0_36_cuda_scatter_gather_internal_kernelILb0ENS0_10OpaqueTypeILi2EEExEclINS0_12TensorAssignEEEvRNS_14TensorIteratorExxxRKT_EUliE_EEviT1_",
+            "_ZN2at6native34_scatter_gather_elementwise_kernelILi128ELi8EZNS0_36_cuda_scatter_gather_internal_kernelILb0ENS0_10OpaqueTypeILi8EEExEclINS0_12TensorAssignEEEvRNS_14TensorIteratorExxxRKT_EUliE_EEviT1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "shared_expert",
+          "cpu_region_total_us": 1124.395,
+          "launch_count": 18,
+          "kernel_count": 18,
+          "gpu_kernel_total_us": 1080.8690000000001,
+          "gpu_transfer_total_us": 4.706,
+          "gpu_activity_total_us": 1085.575,
+          "kernel_names": [
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_13BinaryFunctorIN3c108BFloat16ES4_S4_NS0_15binary_internal10MulFunctorIfEEEESt5arrayIPcLy3EEEEviT0_T1_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_62_GLOBAL__N__bd18916b_23_ActivationSiluKernel_cu_4a8018e4_1256411silu_kernelERNS_18TensorIteratorBaseEENKUlvE_clEvENKUlvE4_clEvEUlN3c108BFloat16EE_St5arrayIPcLy2EEEEviT0_T1_",
+            "_ZN8cublasLt19splitKreduce_kernelILi32ELi16Ei13__nv_bfloat16S1_fS1_Lb0ES1_S1_S1_Lb1ELb0ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT8_PT7_PT3_PKS3_SG_PKT9_S7_PSH_PvxPS3_PiSM_SM_SG_SG_SG_SG_SG_",
+            "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn",
+            "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "shared_gate_mul",
+          "cpu_region_total_us": 298.099,
+          "launch_count": 9,
+          "kernel_count": 9,
+          "gpu_kernel_total_us": 26.496000000000002,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 26.496000000000002,
+          "kernel_names": [
+            "_ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastINS0_13BinaryFunctorIN3c108BFloat16ES5_S5_NS0_15binary_internal10MulFunctorIfEEEEEEvRNS_18TensorIteratorBaseERKT_EUliE_EEviT1_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_19sigmoid_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE0_clEvENKUlvE2_clEvEUlN3c108BFloat16EE_St5arrayIPcLy2EEEEviT0_T1_",
+            "_ZN8internal5gemvx6kernelIii13__nv_bfloat16S2_S2_fLb0ELb1ELb1ELb0ELi7ELb0E18cublasGemvParamsExIi30cublasGemvTensorStridedBatchedIKS2_ES6_S4_IS2_EfEEENSt9enable_ifIXntT5_EvE4typeET11_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "final_add_restore",
+          "cpu_region_total_us": 104.6,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 9.792,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 9.792,
+          "kernel_names": [
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_15CUDAFunctor_addIN3c108BFloat16EEESt5arrayIPcLy3EEEEviT0_T1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        }
+      ]
+    },
+    {
+      "T": 1024,
+      "calls": 3,
+      "stages": [
+        {
+          "stage": "router_matmul",
+          "cpu_region_total_us": 898.197,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 76.77000000000001,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 76.77000000000001,
+          "kernel_names": [
+            "_ZN7cutlass7Kernel2I62cutlass_80_tensorop_bf16_s16816gemm_bf16_64x128_64x4_tn_align2EEvNT_6ParamsE",
+            "_ZN8cublasLt19splitKreduce_kernelILi32ELi16Ei13__nv_bfloat16S1_fS1_Lb0ES1_S1_S1_Lb1ELb0ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT8_PT7_PT3_PKS3_SG_PKT9_S7_PSH_PvxPS3_PiSM_SM_SG_SG_SG_SG_SG_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "fp32_softmax_topk_cast",
+          "cpu_region_total_us": 377.799,
+          "launch_count": 15,
+          "kernel_count": 15,
+          "gpu_kernel_total_us": 83.23200000000001,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 83.23200000000001,
+          "kernel_names": [
+            "_ZN2at6native20bitonicSortKVInPlaceILi2ELin1ELi16ELi16EfxNS0_4GTOpIfLb1EEEjEEvNS_4cuda6detail10TensorInfoIT3_T6_EES8_S8_S8_NS6_IT4_S8_EES8_T5_",
+            "_ZN2at6native27unrolled_elementwise_kernelIZZZNS0_23direct_copy_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE1_clEvENKUlvE5_clEvEUlfE_St5arrayIPcLy2EELi4E23TrivialOffsetCalculatorILi1EjESB_NS0_6memory12LoadWithCastILi1EEENSC_13StoreWithCastILi1EEEEEviT_T0_T2_T3_T4_T5_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZNS0_25bfloat16_copy_kernel_cudaERNS_18TensorIteratorBaseEEUlfE_St5arrayIPcLy2EEEEviT0_T1_",
+            "_ZN2at6native6sbtopk10gatherTopKIfjLi2ELb0EEEvNS_4cuda6detail10TensorInfoIKT_T0_EES8_S8_bS8_S8_NS5_IS6_S8_EES8_NS5_IxS8_EES8_PS6_",
+            "_ZN43_GLOBAL__N__c5dc35cd_10_SoftMax_cu_0af7be2120softmax_warp_forwardIfffLi6ELb0ELb0EEEvPT0_PKT_iiiPKbib"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "flat_tokens",
+          "cpu_region_total_us": 294.5,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 6.495,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 6.495,
+          "kernel_names": [
+            "_ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastIZZZNS0_23direct_copy_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE1_clEvENKUlvE2_clEvEUlxE_EEvS4_RKT_EUliE_EEviT1_",
+            "_ZN50_GLOBAL__N__2530b397_17_RangeFactories_cu_4cc9e74429elementwise_kernel_with_indexIiZZZN2at6native15arange_cuda_outERKN3c106ScalarES6_S6_RNS1_6TensorEENKUlvE_clEvENKUlvE2_clEvEUlxE_EEvT_T0_PN15function_traitsISD_E11result_typeE"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "counts_offsets",
+          "cpu_region_total_us": 260.699,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 5.792,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 5.792,
+          "kernel_names": [
+            "_build"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "stable_sort",
+          "cpu_region_total_us": 298.699,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 79.362,
+          "gpu_transfer_total_us": 8.032,
+          "gpu_activity_total_us": 87.394,
+          "kernel_names": [
+            "_ZN2at6native18radixSortKVInPlaceILin2ELin1ELi128ELi32ExxjEEvNS_4cuda6detail10TensorInfoIT3_T5_EES6_S6_S6_NS4_IT4_S6_EES6_b",
+            "_ZN50_GLOBAL__N__2530b397_17_RangeFactories_cu_4cc9e74429elementwise_kernel_with_indexIiZZZN2at6native15arange_cuda_outERKN3c106ScalarES6_S6_RNS1_6TensorEENKUlvE_clEvENKUlvE2_clEvEUlxE_EEvT_T0_PN15function_traitsISD_E11result_typeE"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "permute",
+          "cpu_region_total_us": 254.79899999999998,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 146.817,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 146.817,
+          "kernel_names": [
+            "_ZN2at6native24vectorized_gather_kernelILi16ExEEvPcS2_PT0_ixxxxb",
+            "_ZN2at6native34_scatter_gather_elementwise_kernelILi128ELi8EZNS0_36_cuda_scatter_gather_internal_kernelILb0ENS0_10OpaqueTypeILi8EEExEclINS0_12TensorAssignEEEvRNS_14TensorIteratorExxxRKT_EUliE_EEviT1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_gate",
+          "cpu_region_total_us": 189.5,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 10789.551,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 10789.551,
+          "kernel_names": [
+            "_linear"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_up",
+          "cpu_region_total_us": 128.5,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 9569.606,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 9569.606,
+          "kernel_names": [
+            "_linear"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_silu_mul",
+          "cpu_region_total_us": 138.0,
+          "launch_count": 6,
+          "kernel_count": 6,
+          "gpu_kernel_total_us": 432.547,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 432.547,
+          "kernel_names": [
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_13BinaryFunctorIN3c108BFloat16ES4_S4_NS0_15binary_internal10MulFunctorIfEEEESt5arrayIPcLy3EEEEviT0_T1_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_62_GLOBAL__N__bd18916b_23_ActivationSiluKernel_cu_4a8018e4_1256411silu_kernelERNS_18TensorIteratorBaseEENKUlvE_clEvENKUlvE4_clEvEUlN3c108BFloat16EE_St5arrayIPcLy2EEEEviT0_T1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "expert_down",
+          "cpu_region_total_us": 131.2,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 5450.12,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 5450.12,
+          "kernel_names": [
+            "_linear"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "weighted_merge",
+          "cpu_region_total_us": 442.898,
+          "launch_count": 15,
+          "kernel_count": 15,
+          "gpu_kernel_total_us": 1466.7290000000003,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 1466.7290000000003,
+          "kernel_names": [
+            "_ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastINS0_13BinaryFunctorIN3c108BFloat16ES5_S5_NS0_15binary_internal10MulFunctorIfEEEEEEvRNS_18TensorIteratorBaseERKT_EUliE_EEviT1_",
+            "_ZN2at6native19indexFuncLargeIndexIN3c108BFloat16ExjLi2ELi2ELin2ELb1ENS0_44_GLOBAL__N__516f300d_11_Indexing_cu_2a2c434e9ReduceAddEEEvNS_4cuda6detail10TensorInfoIT_T1_EENS8_IKS9_SA_EENS8_IKT0_SA_EEiiSA_SA_xxRKT6_S9_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_11FillFunctorIN3c108BFloat16EEESt5arrayIPcLy1EEEEviT0_T1_",
+            "_ZN2at6native34_scatter_gather_elementwise_kernelILi128ELi8EZNS0_36_cuda_scatter_gather_internal_kernelILb0ENS0_10OpaqueTypeILi2EEExEclINS0_12TensorAssignEEEvRNS_14TensorIteratorExxxRKT_EUliE_EEviT1_",
+            "_ZN2at6native34_scatter_gather_elementwise_kernelILi128ELi8EZNS0_36_cuda_scatter_gather_internal_kernelILb0ENS0_10OpaqueTypeILi8EEExEclINS0_12TensorAssignEEEvRNS_14TensorIteratorExxxRKT_EUliE_EEviT1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "shared_expert",
+          "cpu_region_total_us": 542.599,
+          "launch_count": 15,
+          "kernel_count": 15,
+          "gpu_kernel_total_us": 7205.140000000001,
+          "gpu_transfer_total_us": 2.08,
+          "gpu_activity_total_us": 7207.22,
+          "kernel_names": [
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_13BinaryFunctorIN3c108BFloat16ES4_S4_NS0_15binary_internal10MulFunctorIfEEEESt5arrayIPcLy3EEEEviT0_T1_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_62_GLOBAL__N__bd18916b_23_ActivationSiluKernel_cu_4a8018e4_1256411silu_kernelERNS_18TensorIteratorBaseEENKUlvE_clEvENKUlvE4_clEvEUlN3c108BFloat16EE_St5arrayIPcLy2EEEEviT0_T1_",
+            "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "shared_gate_mul",
+          "cpu_region_total_us": 228.2,
+          "launch_count": 9,
+          "kernel_count": 9,
+          "gpu_kernel_total_us": 120.256,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 120.256,
+          "kernel_names": [
+            "_ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastINS0_13BinaryFunctorIN3c108BFloat16ES5_S5_NS0_15binary_internal10MulFunctorIfEEEEEEvRNS_18TensorIteratorBaseERKT_EUliE_EEviT1_",
+            "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_19sigmoid_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE0_clEvENKUlvE2_clEvEUlN3c108BFloat16EE_St5arrayIPcLy2EEEEviT0_T1_",
+            "_ZN8internal5gemvx6kernelIii13__nv_bfloat16S2_S2_fLb0ELb1ELb1ELb0ELi6ELb0E18cublasGemvParamsExIi30cublasGemvTensorStridedBatchedIKS2_ES6_S4_IS2_EfEEENSt9enable_ifIXntT5_EvE4typeET11_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        },
+        {
+          "stage": "final_add_restore",
+          "cpu_region_total_us": 95.49999999999999,
+          "launch_count": 3,
+          "kernel_count": 3,
+          "gpu_kernel_total_us": 59.04,
+          "gpu_transfer_total_us": 0,
+          "gpu_activity_total_us": 59.04,
+          "kernel_names": [
+            "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_15CUDAFunctor_addIN3c108BFloat16EEESt5arrayIPcLy3EEEEviT0_T1_"
+          ],
+          "stream_sync_count": 0,
+          "item_count": 0
+        }
+      ]
+    }
+  ],
+  "accepted_delivery_entries": 39,
+  "accepted_delivery_mismatches": []
+}

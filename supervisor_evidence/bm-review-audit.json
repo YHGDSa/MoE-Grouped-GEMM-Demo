@@ -1,0 +1,352 @@
+{
+  "pids": [
+    41308,
+    38228,
+    41184
+  ],
+  "normal_and_FFN_paired_samples": 2880,
+  "cases": [
+    {
+      "T": 1,
+      "processes": [
+        {
+          "pid": 41308,
+          "medians": {
+            "layer32": {
+              "event_ms": 0.9573680013418198,
+              "wall_ms": 0.9945749999928921
+            },
+            "layer16": {
+              "event_ms": 0.9703759849071503,
+              "wall_ms": 1.0177749999797925
+            },
+            "ffn32": {
+              "event_ms": 0.36419999599456787,
+              "wall_ms": 0.39747500002818015
+            },
+            "ffn16": {
+              "event_ms": 0.3450400084257126,
+              "wall_ms": 0.37689999999201973
+            }
+          },
+          "layer_gain": {
+            "event_ms": -0.01358723452956312,
+            "wall_ms": -0.02332654650183863
+          }
+        },
+        {
+          "pid": 38228,
+          "medians": {
+            "layer32": {
+              "event_ms": 0.966959998011589,
+              "wall_ms": 1.0026750000236007
+            },
+            "layer16": {
+              "event_ms": 0.9580879956483841,
+              "wall_ms": 0.9919999999965512
+            },
+            "ffn32": {
+              "event_ms": 0.36369600147008896,
+              "wall_ms": 0.38959999997700834
+            },
+            "ffn16": {
+              "event_ms": 0.3452320024371147,
+              "wall_ms": 0.37339999997243467
+            }
+          },
+          "layer_gain": {
+            "event_ms": 0.009175149314810227,
+            "wall_ms": 0.01064652058423532
+          }
+        },
+        {
+          "pid": 41184,
+          "medians": {
+            "layer32": {
+              "event_ms": 0.9892719984054565,
+              "wall_ms": 1.0343000000148095
+            },
+            "layer16": {
+              "event_ms": 0.9885679930448532,
+              "wall_ms": 1.0393500000134281
+            },
+            "ffn32": {
+              "event_ms": 0.3683599978685379,
+              "wall_ms": 0.4024250000327356
+            },
+            "ffn16": {
+              "event_ms": 0.3479039967060089,
+              "wall_ms": 0.3826999999887448
+            }
+          },
+          "layer_gain": {
+            "event_ms": 0.0007116398338758989,
+            "wall_ms": -0.004882529245428202
+          }
+        }
+      ]
+    },
+    {
+      "T": 128,
+      "processes": [
+        {
+          "pid": 41308,
+          "medians": {
+            "layer32": {
+              "event_ms": 5.934567928314209,
+              "wall_ms": 5.991975000029015
+            },
+            "layer16": {
+              "event_ms": 5.943375945091248,
+              "wall_ms": 6.007274999973333
+            },
+            "ffn32": {
+              "event_ms": 4.977367997169495,
+              "wall_ms": 5.033025000017233
+            },
+            "ffn16": {
+              "event_ms": 5.161512017250061,
+              "wall_ms": 5.271324999995386
+            }
+          },
+          "layer_gain": {
+            "event_ms": -0.0014841883829512792,
+            "wall_ms": -0.002553415183515373
+          }
+        },
+        {
+          "pid": 38228,
+          "medians": {
+            "layer32": {
+              "event_ms": 5.925375938415527,
+              "wall_ms": 6.031299999960993
+            },
+            "layer16": {
+              "event_ms": 6.0015199184417725,
+              "wall_ms": 6.0640250000005835
+            },
+            "ffn32": {
+              "event_ms": 5.027592062950134,
+              "wall_ms": 5.113100000045279
+            },
+            "ffn16": {
+              "event_ms": 4.7715760469436646,
+              "wall_ms": 4.827950000020564
+            }
+          },
+          "layer_gain": {
+            "event_ms": -0.012850489288382061,
+            "wall_ms": -0.005425861761113149
+          }
+        },
+        {
+          "pid": 41184,
+          "medians": {
+            "layer32": {
+              "event_ms": 6.395079970359802,
+              "wall_ms": 6.457850000003873
+            },
+            "layer16": {
+              "event_ms": 5.829975962638855,
+              "wall_ms": 5.905100000006769
+            },
+            "ffn32": {
+              "event_ms": 4.9571040868759155,
+              "wall_ms": 5.017824999981713
+            },
+            "ffn16": {
+              "event_ms": 4.895688056945801,
+              "wall_ms": 4.985700000020188
+            }
+          },
+          "layer_gain": {
+            "event_ms": 0.08836543254190976,
+            "wall_ms": 0.0855935024809763
+          }
+        }
+      ]
+    },
+    {
+      "T": 1024,
+      "processes": [
+        {
+          "pid": 41308,
+          "medians": {
+            "layer32": {
+              "event_ms": 12.37828016281128,
+              "wall_ms": 12.474375000039117
+            },
+            "layer16": {
+              "event_ms": 11.992608070373535,
+              "wall_ms": 12.170375000010836
+            },
+            "ffn32": {
+              "event_ms": 8.205880165100098,
+              "wall_ms": 8.343024999987847
+            },
+            "ffn16": {
+              "event_ms": 7.529312014579773,
+              "wall_ms": 7.631924999969897
+            }
+          },
+          "layer_gain": {
+            "event_ms": 0.031157162979429054,
+            "wall_ms": 0.024369958416941007
+          }
+        },
+        {
+          "pid": 38228,
+          "medians": {
+            "layer32": {
+              "event_ms": 12.207319974899292,
+              "wall_ms": 12.283025000044745
+            },
+            "layer16": {
+              "event_ms": 11.428344011306763,
+              "wall_ms": 11.562299999980041
+            },
+            "ffn32": {
+              "event_ms": 8.199631929397583,
+              "wall_ms": 8.26424999999631
+            },
+            "ffn16": {
+              "event_ms": 8.154528021812439,
+              "wall_ms": 8.247975000017504
+            }
+          },
+          "layer_gain": {
+            "event_ms": 0.06381220162937162,
+            "wall_ms": 0.05867650681017733
+          }
+        },
+        {
+          "pid": 41184,
+          "medians": {
+            "layer32": {
+              "event_ms": 11.952055931091309,
+              "wall_ms": 12.028200000003153
+            },
+            "layer16": {
+              "event_ms": 11.406744003295898,
+              "wall_ms": 11.496674999960987
+            },
+            "ffn32": {
+              "event_ms": 7.80022394657135,
+              "wall_ms": 7.870074999971166
+            },
+            "ffn16": {
+              "event_ms": 7.742855906486511,
+              "wall_ms": 7.808100000005425
+            }
+          },
+          "layer_gain": {
+            "event_ms": 0.04562494778633619,
+            "wall_ms": 0.0441899037297373
+          }
+        }
+      ]
+    }
+  ],
+  "traces": [
+    {
+      "T": 128,
+      "rows": [
+        {
+          "BM": 32,
+          "projection": "gate",
+          "gpu_kernel_mean_ms": 1.6975619999999998
+        },
+        {
+          "BM": 32,
+          "projection": "up",
+          "gpu_kernel_mean_ms": 1.7399946666666668
+        },
+        {
+          "BM": 32,
+          "projection": "down",
+          "gpu_kernel_mean_ms": 1.7587036666666669
+        },
+        {
+          "BM": 16,
+          "projection": "gate",
+          "gpu_kernel_mean_ms": 1.6849010000000002
+        },
+        {
+          "BM": 16,
+          "projection": "up",
+          "gpu_kernel_mean_ms": 1.7459256666666667
+        },
+        {
+          "BM": 16,
+          "projection": "down",
+          "gpu_kernel_mean_ms": 2.3195093333333334
+        }
+      ]
+    },
+    {
+      "T": 1024,
+      "rows": [
+        {
+          "BM": 32,
+          "projection": "gate",
+          "gpu_kernel_mean_ms": 2.746350333333333
+        },
+        {
+          "BM": 32,
+          "projection": "up",
+          "gpu_kernel_mean_ms": 2.9291153333333333
+        },
+        {
+          "BM": 32,
+          "projection": "down",
+          "gpu_kernel_mean_ms": 2.058216333333333
+        },
+        {
+          "BM": 16,
+          "projection": "gate",
+          "gpu_kernel_mean_ms": 2.326229666666667
+        },
+        {
+          "BM": 16,
+          "projection": "up",
+          "gpu_kernel_mean_ms": 2.819429
+        },
+        {
+          "BM": 16,
+          "projection": "down",
+          "gpu_kernel_mean_ms": 2.4193713333333333
+        }
+      ]
+    }
+  ],
+  "historical_differences": [
+    "moe_stage1/adapters/qwen2_moe_layer.py"
+  ],
+  "regression_summary": "366 passed in 24.41s",
+  "adapter_diff": [
+    "--- ",
+    "+++ ",
+    "@@ -19,9 +19,10 @@",
+    "     diagnose is explicit, retaining intermediates; inverse stays on demand.",
+    "     No autograd, autocast conversion, or runtime-error fallback is added.",
+    "     \"\"\"",
+    "-    def __init__(self,reference,gate,up,down):",
+    "+    def __init__(self,reference,gate,up,down,*,expert_ffn=grouped_expert_ffn):",
+    "         super().__init__()",
+    "         self.reference=reference",
+    "+        self.expert_ffn=expert_ffn",
+    "         e,i,h=gate.shape",
+    "         if up.shape!=gate.shape or down.shape!=(e,h,i) or e!=reference.num_experts:",
+    "             raise ValueError('incompatible packed expert weights')",
+    "@@ -52,7 +53,7 @@",
+    "         order=torch.argsort(flat_ids,stable=True)",
+    "         routing=RoutingView(weights,ids,flat_ids,weights.reshape(-1).contiguous(),tokens,counts,offsets,order)",
+    "         xp=permute_tokens(x,tokens,order)",
+    "-        yp=grouped_expert_ffn(xp,offsets,self.gate_packed,self.up_packed,self.down_packed)",
+    "+        yp=self.expert_ffn(xp,offsets,self.gate_packed,self.up_packed,self.down_packed)",
+    "         weighted=yp*routing.flat_weights.index_select(0,order).unsqueeze(-1)",
+    "         routed=unpermute_tokens(weighted,tokens,order,len(x))",
+    "         shared_raw=self.reference.shared_expert(x)"
+  ],
+  "actual_paired_samples": 2880
+}

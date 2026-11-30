@@ -1,0 +1,5 @@
+2 real-router/uncontrolled 1024 torch.float16 {'A': 0.7456, 'D': 0.5454, 'candidate': 0.4889, 'per_expert': 7.2745}
+2 real-router/uncontrolled 1024 torch.bfloat16 {'A': 0.7221, 'D': 0.555, 'candidate': 0.4978, 'per_expert': 7.5653}
+2 real-router/uncontrolled 128 torch.float16 {'A': 0.6929, 'D': 0.5256, 'candidate': 0.4646, 'per_expert': 7.0285}
+2 real-router/uncontrolled 128 torch.bfloat16 {'A': 0.6907, 'D': 0.5085, 'candidate': 0.4769, 'per_expert': 7.116}
+2 zipf 1024 torch.float16 {'A': 0.6725, 'D': 0.4879, 'candidate': 0.4566, 'per_expert': 6.9546}

@@ -1,0 +1,1165 @@
+{
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "triton": "3.6.0",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "warmup": 10,
+  "iters": 30,
+  "seed": 2026,
+  "precision": "FP32 accumulation; FP32 dot uses IEEE, TF32 disabled",
+  "timing": "CUDA events per call; median/min/p90; allocations and host-induced GPU gaps included; compilation excluded",
+  "cases": [
+    {
+      "shape": {
+        "T": 35,
+        "E": 8,
+        "H": 37,
+        "I": 73,
+        "K": 1
+      },
+      "dtype": "torch.float32",
+      "mode": "sparse_experts",
+      "counts": [
+        8,
+        0,
+        5,
+        3,
+        8,
+        6,
+        5,
+        0
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 7.152557373046875e-07,
+          "relative_l2": 1.3499187614349312e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 7.152557373046875e-07,
+          "relative_l2": 1.3819079607080777e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 1.0132789611816406e-06,
+          "relative_l2": 1.769498917400313e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        }
+      ],
+      "layer_error": {
+        "max_abs": 1.6689300537109375e-06,
+        "relative_l2": 2.8350591468094485e-07,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 1.6496959924697876,
+          "min_ms": 1.3323839902877808,
+          "p90_ms": 2.256959915161133
+        },
+        "ffn_triton": {
+          "median_ms": 0.13011199980974197,
+          "min_ms": 0.03174399957060814,
+          "p90_ms": 0.2160000056028366
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.5245920121669769,
+          "min_ms": 0.46112000942230225,
+          "p90_ms": 0.8919039964675903
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 1.533951997756958,
+          "min_ms": 1.2352319955825806,
+          "p90_ms": 2.0398080348968506
+        },
+        "layer_torch_permute": {
+          "median_ms": 2.249727964401245,
+          "min_ms": 1.7558399438858032,
+          "p90_ms": 2.974368095397949
+        },
+        "layer_triton": {
+          "median_ms": 0.6817759871482849,
+          "min_ms": 0.6101120114326477,
+          "p90_ms": 1.3660160303115845
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.023375988006592,
+          "min_ms": 1.3254079818725586,
+          "p90_ms": 3.313663959503174
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 65,
+        "E": 8,
+        "H": 37,
+        "I": 73,
+        "K": 3
+      },
+      "dtype": "torch.float32",
+      "mode": "zipf",
+      "counts": [
+        57,
+        42,
+        31,
+        21,
+        12,
+        13,
+        11,
+        8
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 9.5367431640625e-07,
+          "relative_l2": 1.3298178771560336e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 1.430511474609375e-06,
+          "relative_l2": 1.333893583108027e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 1.430511474609375e-06,
+          "relative_l2": 1.7308728597149708e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        }
+      ],
+      "layer_error": {
+        "max_abs": 8.344650268554688e-07,
+        "relative_l2": 2.805343491881605e-07,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "baseline_error": {
+        "max_abs": 1.1920928955078125e-07,
+        "relative_l2": 1.875571354848019e-08,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 2.45740807056427,
+          "min_ms": 1.825600028038025,
+          "p90_ms": 3.0146560668945312
+        },
+        "ffn_triton": {
+          "median_ms": 0.12068800255656242,
+          "min_ms": 0.03891199827194214,
+          "p90_ms": 0.15462400019168854
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.634880006313324,
+          "min_ms": 0.5959680080413818,
+          "p90_ms": 1.0117119550704956
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.2420480251312256,
+          "min_ms": 1.5900800228118896,
+          "p90_ms": 2.9120960235595703
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.501904010772705,
+          "min_ms": 2.330656051635742,
+          "p90_ms": 5.331967830657959
+        },
+        "layer_triton": {
+          "median_ms": 0.7608320116996765,
+          "min_ms": 0.5898240208625793,
+          "p90_ms": 1.7029119729995728
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.2862720489501953,
+          "min_ms": 1.7080320119857788,
+          "p90_ms": 2.9909119606018066
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 256,
+        "E": 8,
+        "H": 128,
+        "I": 256,
+        "K": 1
+      },
+      "dtype": "torch.float32",
+      "mode": "uniform",
+      "counts": [
+        27,
+        32,
+        32,
+        32,
+        31,
+        40,
+        28,
+        34
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 1.9073486328125e-06,
+          "relative_l2": 2.2149594524940933e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 1.6689300537109375e-06,
+          "relative_l2": 2.190843629840801e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 2.6226043701171875e-06,
+          "relative_l2": 3.032806858598446e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        }
+      ],
+      "layer_error": {
+        "max_abs": 1.6689300537109375e-06,
+        "relative_l2": 4.549787003519439e-07,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 3.2189440727233887,
+          "min_ms": 1.9037439823150635,
+          "p90_ms": 6.001920223236084
+        },
+        "ffn_triton": {
+          "median_ms": 0.12937600165605545,
+          "min_ms": 0.09011200070381165,
+          "p90_ms": 0.4116480052471161
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 1.091584026813507,
+          "min_ms": 0.6225280165672302,
+          "p90_ms": 2.3848960399627686
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.3001599311828613,
+          "min_ms": 1.702015995979309,
+          "p90_ms": 4.600863933563232
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.081823945045471,
+          "min_ms": 2.292736053466797,
+          "p90_ms": 4.96230411529541
+        },
+        "layer_triton": {
+          "median_ms": 0.8544799983501434,
+          "min_ms": 0.5713919997215271,
+          "p90_ms": 1.5353920459747314
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.4879039525985718,
+          "min_ms": 1.7807999849319458,
+          "p90_ms": 3.0862720012664795
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 256,
+        "E": 8,
+        "H": 128,
+        "I": 256,
+        "K": 2
+      },
+      "dtype": "torch.float32",
+      "mode": "zipf",
+      "counts": [
+        181,
+        105,
+        74,
+        40,
+        35,
+        33,
+        25,
+        19
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 2.1457672119140625e-06,
+          "relative_l2": 2.2451478389815414e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 2.384185791015625e-06,
+          "relative_l2": 2.2472491523755304e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 2.6226043701171875e-06,
+          "relative_l2": 3.056555201881312e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        }
+      ],
+      "layer_error": {
+        "max_abs": 1.9073486328125e-06,
+        "relative_l2": 4.700519660615485e-07,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 2.261344075202942,
+          "min_ms": 1.830880045890808,
+          "p90_ms": 3.035615921020508
+        },
+        "ffn_triton": {
+          "median_ms": 0.13619199395179749,
+          "min_ms": 0.10751999914646149,
+          "p90_ms": 0.14508800208568573
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.7245439887046814,
+          "min_ms": 0.623199999332428,
+          "p90_ms": 1.0658880472183228
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.0213279724121094,
+          "min_ms": 1.66486394405365,
+          "p90_ms": 3.0554239749908447
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.04420804977417,
+          "min_ms": 2.3988161087036133,
+          "p90_ms": 4.213759899139404
+        },
+        "layer_triton": {
+          "median_ms": 0.7179520130157471,
+          "min_ms": 0.6148160099983215,
+          "p90_ms": 1.1203199625015259
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.1021599769592285,
+          "min_ms": 1.7440320253372192,
+          "p90_ms": 2.925568103790283
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 1024,
+        "E": 8,
+        "H": 256,
+        "I": 512,
+        "K": 2
+      },
+      "dtype": "torch.float32",
+      "mode": "uniform",
+      "counts": [
+        251,
+        247,
+        275,
+        241,
+        237,
+        263,
+        280,
+        254
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 3.337860107421875e-06,
+          "relative_l2": 2.7404519700125063e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 3.337860107421875e-06,
+          "relative_l2": 2.7398777087692304e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 4.5299530029296875e-06,
+          "relative_l2": 4.255984135770118e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        }
+      ],
+      "layer_error": {
+        "max_abs": 2.6226043701171875e-06,
+        "relative_l2": 6.091752494082105e-07,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 3.207568049430847,
+          "min_ms": 1.9975359439849854,
+          "p90_ms": 4.30463981628418
+        },
+        "ffn_triton": {
+          "median_ms": 1.1287840008735657,
+          "min_ms": 1.0506240129470825,
+          "p90_ms": 1.7447680234909058
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.6382240056991577,
+          "min_ms": 0.49663999676704407,
+          "p90_ms": 1.0209280252456665
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.2233920097351074,
+          "min_ms": 1.7067519426345825,
+          "p90_ms": 3.2276480197906494
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.0515360832214355,
+          "min_ms": 2.3848960399627686,
+          "p90_ms": 3.6864640712738037
+        },
+        "layer_triton": {
+          "median_ms": 1.5528639554977417,
+          "min_ms": 1.439743995666504,
+          "p90_ms": 2.2066879272460938
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.297775983810425,
+          "min_ms": 1.8012160062789917,
+          "p90_ms": 3.1989760398864746
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 1024,
+        "E": 8,
+        "H": 256,
+        "I": 512,
+        "K": 2
+      },
+      "dtype": "torch.float32",
+      "mode": "zipf",
+      "counts": [
+        732,
+        409,
+        288,
+        175,
+        142,
+        117,
+        105,
+        80
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 3.6954879760742188e-06,
+          "relative_l2": 2.9059276617666094e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 3.5762786865234375e-06,
+          "relative_l2": 2.907769570936278e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        },
+        {
+          "max_abs": 4.291534423828125e-06,
+          "relative_l2": 4.1711587895668374e-07,
+          "violations": 0,
+          "atol": 2e-05,
+          "rtol": 0.0002
+        }
+      ],
+      "layer_error": {
+        "max_abs": 2.5033950805664062e-06,
+        "relative_l2": 6.282287144050192e-07,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 2e-05,
+        "rtol": 0.0002
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 4.061199903488159,
+          "min_ms": 2.129120111465454,
+          "p90_ms": 4.938752174377441
+        },
+        "ffn_triton": {
+          "median_ms": 1.0368000268936157,
+          "min_ms": 0.971776008605957,
+          "p90_ms": 1.4929920434951782
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.6627679765224457,
+          "min_ms": 0.6063680052757263,
+          "p90_ms": 2.0337600708007812
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.1298240423202515,
+          "min_ms": 1.6943999528884888,
+          "p90_ms": 3.6761600971221924
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.3954880237579346,
+          "min_ms": 2.5349440574645996,
+          "p90_ms": 4.735936164855957
+        },
+        "layer_triton": {
+          "median_ms": 1.86324805021286,
+          "min_ms": 1.4551039934158325,
+          "p90_ms": 2.5630719661712646
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.268671989440918,
+          "min_ms": 1.7442560195922852,
+          "p90_ms": 3.7639360427856445
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 35,
+        "E": 8,
+        "H": 37,
+        "I": 73,
+        "K": 1
+      },
+      "dtype": "torch.float16",
+      "mode": "sparse_experts",
+      "counts": [
+        8,
+        0,
+        5,
+        3,
+        8,
+        6,
+        5,
+        0
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        }
+      ],
+      "layer_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 2.1609760522842407,
+          "min_ms": 1.4907200336456299,
+          "p90_ms": 4.240608215332031
+        },
+        "ffn_triton": {
+          "median_ms": 0.12414399906992912,
+          "min_ms": 0.12083200365304947,
+          "p90_ms": 0.14406399428844452
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.5379039943218231,
+          "min_ms": 0.2088959962129593,
+          "p90_ms": 1.119968056678772
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.4253439903259277,
+          "min_ms": 1.318943977355957,
+          "p90_ms": 5.495967864990234
+        },
+        "layer_torch_permute": {
+          "median_ms": 4.487519979476929,
+          "min_ms": 2.5589759349823,
+          "p90_ms": 9.073663711547852
+        },
+        "layer_triton": {
+          "median_ms": 1.0151520371437073,
+          "min_ms": 0.7352319955825806,
+          "p90_ms": 2.783936023712158
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.2448160648345947,
+          "min_ms": 1.47433602809906,
+          "p90_ms": 3.740607976913452
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 65,
+        "E": 8,
+        "H": 37,
+        "I": 73,
+        "K": 3
+      },
+      "dtype": "torch.float16",
+      "mode": "zipf",
+      "counts": [
+        57,
+        42,
+        31,
+        21,
+        12,
+        13,
+        11,
+        8
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 1.52587890625e-05,
+          "relative_l2": 1.829095291698588e-07,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        }
+      ],
+      "layer_error": {
+        "max_abs": 0.0009765625,
+        "relative_l2": 0.00012818273707435404,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "baseline_error": {
+        "max_abs": 0.001953125,
+        "relative_l2": 0.00024687227901432464,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 2.28711998462677,
+          "min_ms": 1.7422080039978027,
+          "p90_ms": 3.9187839031219482
+        },
+        "ffn_triton": {
+          "median_ms": 0.12467200309038162,
+          "min_ms": 0.12124799937009811,
+          "p90_ms": 0.25628799200057983
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.7845119833946228,
+          "min_ms": 0.5942080020904541,
+          "p90_ms": 1.1315200328826904
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.1089279651641846,
+          "min_ms": 1.6035840511322021,
+          "p90_ms": 3.689471960067749
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.0454399585723877,
+          "min_ms": 2.365504026412964,
+          "p90_ms": 4.191232204437256
+        },
+        "layer_triton": {
+          "median_ms": 0.7382239997386932,
+          "min_ms": 0.6383039951324463,
+          "p90_ms": 1.4449599981307983
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.114735960960388,
+          "min_ms": 1.7355200052261353,
+          "p90_ms": 3.1819519996643066
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 256,
+        "E": 8,
+        "H": 128,
+        "I": 256,
+        "K": 1
+      },
+      "dtype": "torch.float16",
+      "mode": "uniform",
+      "counts": [
+        27,
+        32,
+        32,
+        32,
+        31,
+        40,
+        28,
+        34
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        }
+      ],
+      "layer_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 2.4265600442886353,
+          "min_ms": 1.8056639432907104,
+          "p90_ms": 3.0320639610290527
+        },
+        "ffn_triton": {
+          "median_ms": 0.12489599734544754,
+          "min_ms": 0.01945599913597107,
+          "p90_ms": 0.19942399859428406
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.6705919802188873,
+          "min_ms": 0.588703989982605,
+          "p90_ms": 1.272544026374817
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.242560029029846,
+          "min_ms": 1.6067520380020142,
+          "p90_ms": 3.5482239723205566
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.185696005821228,
+          "min_ms": 2.327455997467041,
+          "p90_ms": 4.602719783782959
+        },
+        "layer_triton": {
+          "median_ms": 0.7030560076236725,
+          "min_ms": 0.6215680241584778,
+          "p90_ms": 1.0800000429153442
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.110975980758667,
+          "min_ms": 1.697152018547058,
+          "p90_ms": 2.9473280906677246
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 256,
+        "E": 8,
+        "H": 128,
+        "I": 256,
+        "K": 2
+      },
+      "dtype": "torch.float16",
+      "mode": "zipf",
+      "counts": [
+        181,
+        105,
+        74,
+        40,
+        35,
+        33,
+        25,
+        19
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        }
+      ],
+      "layer_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 2.55732798576355,
+          "min_ms": 1.8607360124588013,
+          "p90_ms": 3.3760321140289307
+        },
+        "ffn_triton": {
+          "median_ms": 0.11712000146508217,
+          "min_ms": 0.028672000393271446,
+          "p90_ms": 0.27715200185775757
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.5753439962863922,
+          "min_ms": 0.24268800020217896,
+          "p90_ms": 1.0185920000076294
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.183168053627014,
+          "min_ms": 1.5444159507751465,
+          "p90_ms": 2.9593279361724854
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.295472025871277,
+          "min_ms": 2.380160093307495,
+          "p90_ms": 4.0960001945495605
+        },
+        "layer_triton": {
+          "median_ms": 0.8146399855613708,
+          "min_ms": 0.5931519865989685,
+          "p90_ms": 1.6168960332870483
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 1.9891040325164795,
+          "min_ms": 1.627392053604126,
+          "p90_ms": 3.1773440837860107
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 1024,
+        "E": 8,
+        "H": 256,
+        "I": 512,
+        "K": 2
+      },
+      "dtype": "torch.float16",
+      "mode": "uniform",
+      "counts": [
+        251,
+        247,
+        275,
+        241,
+        237,
+        263,
+        280,
+        254
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        }
+      ],
+      "layer_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 3.8343359231948853,
+          "min_ms": 2.0746240615844727,
+          "p90_ms": 5.016575813293457
+        },
+        "ffn_triton": {
+          "median_ms": 0.26009601354599,
+          "min_ms": 0.11673600226640701,
+          "p90_ms": 0.28435200452804565
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.6614240109920502,
+          "min_ms": 0.2662400007247925,
+          "p90_ms": 0.92467200756073
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.5317599773406982,
+          "min_ms": 1.6369919776916504,
+          "p90_ms": 3.3011839389801025
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.606495976448059,
+          "min_ms": 2.3490560054779053,
+          "p90_ms": 4.595327854156494
+        },
+        "layer_triton": {
+          "median_ms": 0.6450880169868469,
+          "min_ms": 0.5867519974708557,
+          "p90_ms": 1.2881920337677002
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.4185919761657715,
+          "min_ms": 1.7129600048065186,
+          "p90_ms": 3.5961599349975586
+        }
+      }
+    },
+    {
+      "shape": {
+        "T": 1024,
+        "E": 8,
+        "H": 256,
+        "I": 512,
+        "K": 2
+      },
+      "dtype": "torch.float16",
+      "mode": "zipf",
+      "counts": [
+        733,
+        409,
+        288,
+        175,
+        142,
+        117,
+        104,
+        80
+      ],
+      "router_matmul_included": false,
+      "linear_errors": [
+        {
+          "max_abs": 0.001953125,
+          "relative_l2": 7.768671560643777e-06,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.001953125,
+          "relative_l2": 6.6474980533916375e-06,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        },
+        {
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "violations": 0,
+          "atol": 0.004,
+          "rtol": 0.01
+        }
+      ],
+      "layer_error": {
+        "max_abs": 0.001953125,
+        "relative_l2": 4.441346937046527e-05,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "baseline_error": {
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "violations": 0,
+        "atol": 0.004,
+        "rtol": 0.01
+      },
+      "timing": {
+        "ffn_torch_permute": {
+          "median_ms": 4.220463991165161,
+          "min_ms": 1.971168041229248,
+          "p90_ms": 5.052703857421875
+        },
+        "ffn_triton": {
+          "median_ms": 0.2810560017824173,
+          "min_ms": 0.11059200018644333,
+          "p90_ms": 0.4227519929409027
+        },
+        "ffn_torch_presegmented": {
+          "median_ms": 0.8253120183944702,
+          "min_ms": 0.5661119818687439,
+          "p90_ms": 1.2513279914855957
+        },
+        "experts_torch_gather_merge": {
+          "median_ms": 2.2322559356689453,
+          "min_ms": 1.54966402053833,
+          "p90_ms": 3.3452160358428955
+        },
+        "layer_torch_permute": {
+          "median_ms": 3.445248007774353,
+          "min_ms": 2.5117759704589844,
+          "p90_ms": 4.5999040603637695
+        },
+        "layer_triton": {
+          "median_ms": 0.6870719790458679,
+          "min_ms": 0.5867519974708557,
+          "p90_ms": 1.2533760070800781
+        },
+        "layer_torch_per_expert": {
+          "median_ms": 2.481168031692505,
+          "min_ms": 1.7520639896392822,
+          "p90_ms": 4.063968181610107
+        }
+      }
+    }
+  ]
+}

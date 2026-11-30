@@ -1,0 +1,183 @@
+{
+  "manifest_verified": true,
+  "offline": true,
+  "performance_executed": false,
+  "real_cases": [
+    {
+      "T": 1,
+      "label": "real_weights/synthetic_hidden",
+      "backend": "F",
+      "errors": {
+        "32": {
+          "max_abs": 0.00048828125,
+          "relative_l2": 4.52275886128478e-05,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.00048828125,
+          "relative_l2": 4.52275886128478e-05,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    },
+    {
+      "T": 1,
+      "label": "real_weights/real_prefix_hidden",
+      "backend": "F",
+      "errors": {
+        "32": {
+          "max_abs": 0.000244140625,
+          "relative_l2": 0.00022929690374159624,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.000244140625,
+          "relative_l2": 0.00022929690374159624,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    },
+    {
+      "T": 128,
+      "label": "real_weights/synthetic_hidden",
+      "backend": "F",
+      "errors": {
+        "32": {
+          "max_abs": 0.00390625,
+          "relative_l2": 0.0002651279079138872,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.0078125,
+          "relative_l2": 0.00027440696514968374,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    },
+    {
+      "T": 128,
+      "label": "real_weights/real_prefix_hidden",
+      "backend": "F",
+      "errors": {
+        "32": {
+          "max_abs": 0.0009765625,
+          "relative_l2": 0.0006269084940204495,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.00048828125,
+          "relative_l2": 0.0006046973741465271,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    },
+    {
+      "T": 1024,
+      "label": "real_weights/synthetic_hidden",
+      "backend": "F",
+      "errors": {
+        "32": {
+          "max_abs": 0.015625,
+          "relative_l2": 0.0008548582588685635,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.015625,
+          "relative_l2": 0.0008546652343129344,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    },
+    {
+      "T": 1024,
+      "label": "real_weights/real_prefix_hidden",
+      "backend": "F",
+      "errors": {
+        "32": {
+          "max_abs": 0.0078125,
+          "relative_l2": 0.002405644205668236,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.0078125,
+          "relative_l2": 0.002405000887508511,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    },
+    {
+      "T": 1025,
+      "label": "real_weights/synthetic_hidden",
+      "backend": "D",
+      "errors": {
+        "32": {
+          "max_abs": 0.015625,
+          "relative_l2": 0.0008497530260101663,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.015625,
+          "relative_l2": 0.000853496884391877,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    },
+    {
+      "T": 1025,
+      "label": "real_weights/real_prefix_hidden",
+      "backend": "D",
+      "errors": {
+        "32": {
+          "max_abs": 0.00390625,
+          "relative_l2": 0.0023960966165835697,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        },
+        "16": {
+          "max_abs": 0.00390625,
+          "relative_l2": 0.002397566804927645,
+          "violations": 0,
+          "atol": 0.03,
+          "rtol": 0.06
+        }
+      }
+    }
+  ],
+  "pytest_stdout": "........................................................................ [ 19%]\n........................................................................ [ 39%]\n........................................................................ [ 59%]\n........................................................................ [ 78%]\n........................................................................ [ 98%]\n......                                                                   [100%]\n366 passed in 20.24s\n",
+  "pytest_stderr": "",
+  "sharing": {
+    "scheme": "one packed GPU copy, original expert Parameters are slice views",
+    "alias_checks": 180,
+    "all_shared": true
+  },
+  "passed": true
+}

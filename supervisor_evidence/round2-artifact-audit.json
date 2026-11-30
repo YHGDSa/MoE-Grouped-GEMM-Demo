@@ -1,0 +1,200 @@
+[
+  {
+    "dtype": "torch.float16",
+    "mode": "uniform",
+    "stage_medians": [
+      0.13571199774742126,
+      0.3335359990596771,
+      0.21094399690628052,
+      0.05270399898290634
+    ],
+    "trace_counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "in_layout": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "layout_ranges": 6,
+    "independent_error": {
+      "max_abs": 0.0012685291304871393,
+      "relative_l2": 0.0006009702328871752,
+      "violations": 0,
+      "atol": 0.004,
+      "rtol": 0.015
+    },
+    "latency": {
+      "original": 7.138400077819824,
+      "triton": 0.6379519999027252,
+      "per_expert": 6.773279905319214
+    }
+  },
+  {
+    "dtype": "torch.float16",
+    "mode": "zipf",
+    "stage_medians": [
+      0.1632160022854805,
+      0.430416002869606,
+      0.23348800092935562,
+      0.08219200000166893
+    ],
+    "trace_counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "in_layout": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "layout_ranges": 6,
+    "independent_error": {
+      "max_abs": 0.0018537028886034257,
+      "relative_l2": 0.0005752567577557362,
+      "violations": 0,
+      "atol": 0.004,
+      "rtol": 0.015
+    },
+    "latency": {
+      "original": 8.886032104492188,
+      "triton": 0.752591997385025,
+      "per_expert": 9.18606424331665
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "mode": "uniform",
+    "stage_medians": [
+      0.15937599539756775,
+      0.4238400012254715,
+      0.23689600080251694,
+      0.07635200023651123
+    ],
+    "trace_counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "in_layout": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "layout_ranges": 6,
+    "independent_error": {
+      "max_abs": 0.011695069150779336,
+      "relative_l2": 0.00467251078995037,
+      "violations": 0,
+      "atol": 0.03,
+      "rtol": 0.06
+    },
+    "latency": {
+      "original": 8.767343997955322,
+      "triton": 0.856799989938736,
+      "per_expert": 9.899791717529297
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "mode": "zipf",
+    "stage_medians": [
+      0.1634880006313324,
+      0.43055999279022217,
+      0.23225600272417068,
+      0.07115200161933899
+    ],
+    "trace_counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "in_layout": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "layout_ranges": 6,
+    "independent_error": {
+      "max_abs": 0.013112585469274851,
+      "relative_l2": 0.004868019062616881,
+      "violations": 0,
+      "atol": 0.03,
+      "rtol": 0.06
+    },
+    "latency": {
+      "original": 8.927167892456055,
+      "triton": 0.7938559949398041,
+      "per_expert": 9.185312271118164
+    }
+  },
+  {
+    "dtype": "torch.float32",
+    "mode": "uniform",
+    "stage_medians": [
+      0.1762080043554306,
+      0.43404799699783325,
+      1.1684159636497498,
+      0.0384799987077713
+    ],
+    "trace_counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "in_layout": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "layout_ranges": 6,
+    "independent_error": {
+      "max_abs": 1.5583910784044974e-06,
+      "relative_l2": 6.099809154322956e-07,
+      "violations": 0,
+      "atol": 2e-05,
+      "rtol": 0.0002
+    },
+    "latency": {
+      "original": 8.825551986694336,
+      "triton": 2.0183520317077637,
+      "per_expert": 9.238751888275146
+    }
+  },
+  {
+    "dtype": "torch.float32",
+    "mode": "zipf",
+    "stage_medians": [
+      0.1891999989748001,
+      0.443807989358902,
+      1.5275999903678894,
+      0.04307200014591217
+    ],
+    "trace_counts": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "in_layout": {
+      "aten::item": 9,
+      "aten::_local_scalar_dense": 9,
+      "cudaStreamSynchronize": 12
+    },
+    "layout_ranges": 6,
+    "independent_error": {
+      "max_abs": 2.0398335913718313e-06,
+      "relative_l2": 5.998422271179022e-07,
+      "violations": 0,
+      "atol": 2e-05,
+      "rtol": 0.0002
+    },
+    "latency": {
+      "original": 8.589903831481934,
+      "triton": 1.9724000096321106,
+      "per_expert": 8.974976062774658
+    }
+  }
+]

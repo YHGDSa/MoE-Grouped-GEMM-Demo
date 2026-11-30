@@ -1,0 +1,11 @@
+{
+  "status": "stage2-delivery-complete",
+  "manifest_sha256": "e6e205a2c2839f2d08778a80b0a8664db7cf496ae6cb231732312cbbadaf2a85",
+  "bundle_sha256": "f668feecab3da13d7d67f5ed99246170b42a3ec4d69ba80ef6039e359092841a",
+  "selfcheck_sha256": "43c3a657b4f2bde4ce7f66d953d2f9cce31671aaabdc8de5a1920ae506629e54",
+  "code_bundle_members": 112,
+  "weight_env_cache_exclusion_verified": true,
+  "regression": "366 passed",
+  "real_cases": 8,
+  "performance_executed": false
+}

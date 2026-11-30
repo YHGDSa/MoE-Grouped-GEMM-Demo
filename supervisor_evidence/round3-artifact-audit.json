@@ -1,0 +1,497 @@
+{
+  "paired_samples": 3360,
+  "cases": [
+    {
+      "case": "float16_uniform",
+      "orders": [
+        [
+          "A",
+          "B",
+          "C",
+          "per_expert"
+        ],
+        [
+          "B",
+          "C",
+          "per_expert",
+          "A"
+        ],
+        [
+          "C",
+          "per_expert",
+          "A",
+          "B"
+        ]
+      ],
+      "medians": {
+        "A": {
+          "event_ms": [
+            0.7179359793663025,
+            0.7224319875240326,
+            0.6609279811382294
+          ],
+          "wall_ms": [
+            0.7351500000822853,
+            0.7700500000282773,
+            0.6898500000716012
+          ]
+        },
+        "B": {
+          "event_ms": [
+            0.6475519835948944,
+            0.6682559847831726,
+            0.6684480011463165
+          ],
+          "wall_ms": [
+            0.6678499998997722,
+            0.6932500002676534,
+            0.74640000002546
+          ]
+        },
+        "C": {
+          "event_ms": [
+            0.586575984954834,
+            0.6127519905567169,
+            0.6245760023593903
+          ],
+          "wall_ms": [
+            0.6098499998188345,
+            0.6465999997544714,
+            0.6504499999664404
+          ]
+        },
+        "per_expert": {
+          "event_ms": [
+            8.990032196044922,
+            8.834047794342041,
+            7.5279200077056885
+          ],
+          "wall_ms": [
+            9.016600000222752,
+            8.861150000029738,
+            7.552250000117056
+          ]
+        }
+      },
+      "wins_vs_A": {
+        "B": {
+          "event_ms": [
+            true,
+            true,
+            false
+          ],
+          "wall_ms": [
+            true,
+            true,
+            false
+          ]
+        },
+        "C": {
+          "event_ms": [
+            true,
+            true,
+            true
+          ],
+          "wall_ms": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "trace_counts": {
+        "production_layer_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "isolated_layout_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "production_layer_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "isolated_layout_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "production_layer_C": {},
+        "isolated_layout_C": {}
+      }
+    },
+    {
+      "case": "float16_zipf",
+      "orders": [
+        [
+          "A",
+          "B",
+          "C",
+          "per_expert"
+        ],
+        [
+          "B",
+          "C",
+          "per_expert",
+          "A"
+        ],
+        [
+          "C",
+          "per_expert",
+          "A",
+          "B"
+        ]
+      ],
+      "medians": {
+        "A": {
+          "event_ms": [
+            1.5627359747886658,
+            0.8408159911632538,
+            0.7979680001735687
+          ],
+          "wall_ms": [
+            1.6041999999742984,
+            0.8844499998303945,
+            0.8409999998093554
+          ]
+        },
+        "B": {
+          "event_ms": [
+            0.9014880061149597,
+            0.6952160000801086,
+            0.6899200081825256
+          ],
+          "wall_ms": [
+            0.983500000074855,
+            0.720700000101715,
+            0.7209000000329979
+          ]
+        },
+        "C": {
+          "event_ms": [
+            1.0940799713134766,
+            0.5855039954185486,
+            0.8065440058708191
+          ],
+          "wall_ms": [
+            1.1336500001561944,
+            0.612900000078298,
+            0.8845499999097228
+          ]
+        },
+        "per_expert": {
+          "event_ms": [
+            10.05950403213501,
+            10.553888320922852,
+            9.770784378051758
+          ],
+          "wall_ms": [
+            10.087050000038289,
+            10.586950000060824,
+            9.804900000062844
+          ]
+        }
+      },
+      "wins_vs_A": {
+        "B": {
+          "event_ms": [
+            true,
+            true,
+            true
+          ],
+          "wall_ms": [
+            true,
+            true,
+            true
+          ]
+        },
+        "C": {
+          "event_ms": [
+            true,
+            true,
+            false
+          ],
+          "wall_ms": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "trace_counts": {
+        "production_layer_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "isolated_layout_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "production_layer_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "isolated_layout_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "production_layer_C": {},
+        "isolated_layout_C": {}
+      }
+    },
+    {
+      "case": "bfloat16_uniform",
+      "orders": [
+        [
+          "A",
+          "B",
+          "C",
+          "per_expert"
+        ],
+        [
+          "B",
+          "C",
+          "per_expert",
+          "A"
+        ],
+        [
+          "C",
+          "per_expert",
+          "A",
+          "B"
+        ]
+      ],
+      "medians": {
+        "A": {
+          "event_ms": [
+            1.5682079792022705,
+            0.7887200117111206,
+            0.8054400086402893
+          ],
+          "wall_ms": [
+            1.6088499999113992,
+            0.82290000023022,
+            0.8316999999351538
+          ]
+        },
+        "B": {
+          "event_ms": [
+            0.7296160161495209,
+            0.6985760033130646,
+            0.9880640208721161
+          ],
+          "wall_ms": [
+            0.8634000000711239,
+            0.7384499997442617,
+            1.025149999804853
+          ]
+        },
+        "C": {
+          "event_ms": [
+            1.0656160116195679,
+            0.6759679913520813,
+            0.6232320070266724
+          ],
+          "wall_ms": [
+            1.106850000041959,
+            0.7113500000741624,
+            0.6549500001256092
+          ]
+        },
+        "per_expert": {
+          "event_ms": [
+            9.476416110992432,
+            8.959935665130615,
+            10.417712211608887
+          ],
+          "wall_ms": [
+            9.684999999990396,
+            8.987550000256306,
+            10.45414999998684
+          ]
+        }
+      },
+      "wins_vs_A": {
+        "B": {
+          "event_ms": [
+            true,
+            true,
+            false
+          ],
+          "wall_ms": [
+            true,
+            true,
+            false
+          ]
+        },
+        "C": {
+          "event_ms": [
+            true,
+            true,
+            true
+          ],
+          "wall_ms": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "trace_counts": {
+        "production_layer_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "isolated_layout_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "production_layer_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "isolated_layout_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "production_layer_C": {},
+        "isolated_layout_C": {}
+      }
+    },
+    {
+      "case": "bfloat16_zipf",
+      "orders": [
+        [
+          "A",
+          "B",
+          "C",
+          "per_expert"
+        ],
+        [
+          "B",
+          "C",
+          "per_expert",
+          "A"
+        ],
+        [
+          "C",
+          "per_expert",
+          "A",
+          "B"
+        ]
+      ],
+      "medians": {
+        "A": {
+          "event_ms": [
+            1.6002879738807678,
+            0.8101119995117188,
+            0.7730240225791931
+          ],
+          "wall_ms": [
+            1.683299999740484,
+            0.8660999999392516,
+            0.829349999776241
+          ]
+        },
+        "B": {
+          "event_ms": [
+            1.4054719805717468,
+            0.8515999913215637,
+            0.758400022983551
+          ],
+          "wall_ms": [
+            1.4764000002287503,
+            1.0754499999166,
+            0.7846500000141532
+          ]
+        },
+        "C": {
+          "event_ms": [
+            0.6752640008926392,
+            0.6304000020027161,
+            0.6369760036468506
+          ],
+          "wall_ms": [
+            0.7212499999695865,
+            0.672749999921507,
+            0.6644000000051165
+          ]
+        },
+        "per_expert": {
+          "event_ms": [
+            9.907519817352295,
+            9.71401596069336,
+            9.698256015777588
+          ],
+          "wall_ms": [
+            10.041150000233756,
+            9.741150000081689,
+            9.736199999906603
+          ]
+        }
+      },
+      "wins_vs_A": {
+        "B": {
+          "event_ms": [
+            true,
+            false,
+            true
+          ],
+          "wall_ms": [
+            true,
+            false,
+            true
+          ]
+        },
+        "C": {
+          "event_ms": [
+            true,
+            true,
+            true
+          ],
+          "wall_ms": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "trace_counts": {
+        "production_layer_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "isolated_layout_A": {
+          "aten::item": 9,
+          "aten::_local_scalar_dense": 9,
+          "cudaStreamSynchronize": 12
+        },
+        "production_layer_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "isolated_layout_B": {
+          "aten::item": 3,
+          "aten::_local_scalar_dense": 3,
+          "cudaStreamSynchronize": 6
+        },
+        "production_layer_C": {},
+        "isolated_layout_C": {}
+      }
+    }
+  ]
+}

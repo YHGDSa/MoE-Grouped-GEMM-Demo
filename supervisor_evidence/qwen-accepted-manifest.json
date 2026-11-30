@@ -1,0 +1,16 @@
+{
+  "moe_stage1/adapters/qwen2_moe_layer.py": "cda3a0eeb1ed4198dbebd3397a3d8ba829be281efb69aafa0c95ec290ac4a808",
+  "moe_stage1/adapters/__init__.py": "36e1d41e5e7824725a12a0216bf632d7694e35daa5de458b5984bc9dc07bd885",
+  "moe_stage1/QWEN_LAYER_RESULTS.md": "713702648195c5b6199a2dfae2eb221fc5a6710049b5a3a23c2e138002a92cdf",
+  "moe_stage1/qwen_validation.py": "1dab1419ed63e2ddc23a6936869895324c7a5ddb7f4443776dd77e5a2f61d579",
+  "moe_stage1/run_qwen_layer.py": "3bdab4564fabf69c1102fd92711d490795724ee3c170b5d0ae896989ed3b33b8",
+  "moe_stage1/measure_qwen_validation_memory.py": "fc0df6ce3056b99cd383836c87f1fea42eed710eb7e96dc5cf127f7ad83c6d89",
+  "moe_stage1/qwen_results/audit.json": "69b2f3b9ecdf694658cd4f30ff115f511e790bfcd9d6002fed29933156fab743",
+  "moe_stage1/qwen_results/delivery_manifest.json": "45a3c33b836c20a82a8b8ac889e790e7db24e0529811639bde8669b941bb1d6d",
+  "moe_stage1/qwen_results/environment.json": "77c94c13d1cca57ddb1ba2cc5d9cebb03e65d77830814b906b0017104a5e896d",
+  "moe_stage1/qwen_results/prefix_manifest.json": "94692ed98a482b9818aa5312c3da8c0e753ba0a1de1ba78e3af40f22b0cefac1",
+  "moe_stage1/qwen_results/results.json": "099ee0e03a92536c63972fda9a66d3c9c50217b8fa94377c3648d744ff6e6a00",
+  "moe_stage1/qwen_results/results_initial_last_case_overlapped_regression.json": "b01ca5124a92ba53445e7dd055b566ba937a656abd7b21f4218b832f3b0044a8",
+  "moe_stage1/qwen_results/validation_memory.json": "cb32855a93f5a30ce32ae6ffe0528069bfef1ca4d9ec33638bd234b0a9fb39ae",
+  "moe_stage1/qwen_results/weight_manifest.json": "4cfa79dad392a7d5478cc8d7d168129c4981c0df0a07640485cc96a600909afe"
+}

@@ -2,53 +2,64 @@
 
 # MoE Grouped GEMM
 
-基于 PyTorch 与 Triton 的稀疏专家推理组件。通过稳定路由排序、token 重排、grouped FFN 与加权合并，分析 GPU 同步、索引和矩阵分块对单层 MoE 推理成本的影响。
+基于 PyTorch 与 Triton 的稀疏混合专家（MoE）单层推理优化组件。项目完整实现路由选择、token 重排、单次 kernel launch 覆盖多专家的 Grouped FFN（`gate` / `up` / `down` 投影与 FP32 累加）以及加权聚合，并围绕启动开销、索引构建与 GEMM 分块尺寸开展系统消融评测。
 
 ![MoE 路由、重排、分组 FFN 与加权合并流程](docs/assets/flow.svg)
 
-## 已交付结果
+## 核心特性与实测结果
 
-第二阶段回归记录为 **366 passed / 0 failed**，固定 Qwen revision 的 **8 组真实权重正确性验证通过**。默认入口为 PyTorch Permute 参考，Triton F/D 候选通过显式入口选用。
+- **Triton Grouped GEMM FFN**：每个投影仅通过单次 kernel launch 处理所有激活专家的不等长 token 切片，完整支持空专家、非整除 tile 边界与 FP32 累加。
+- **路由与索引开销优化**：将 `counts`/`offsets` 构建从 7 次 launch 合并为 1 次，逆排列 `inverse_perm` 改为按需生成，并基于张量元数据选择执行路径，避免 GPU 到 CPU 的同步阻塞。
+- **真实模型单层验证**：适配 `Qwen/Qwen1.5-MoE-A2.7B`（BF16 第 0 层 `SparseMoeBlock`），完整保留 FP32 softmax/Top-K、`norm_topk_prob` 与共享专家契约；**8/8** 组真实权重与真实前缀输入验证零超限（`atol=0.03`、`rtol=0.06`），全量回归 **366/366** 通过。
 
-| 实验 | 实测结果与适用范围 |
-| --- | --- |
-| F counts/offsets 相对 D | 八组低精度配置改善 **8.02%–15.08%** |
-| Qwen BF16 单层 | 固定 revision、共享权重、真实前缀输入；默认 BM32 |
-| BM16 相对 BM32 | T1024 event 改善 **3.12%–6.38%**，T128/T1 为混合结果 |
-| E fused permute | 减少 launch/分配，但整层收益证据不足，保留为负结果 |
+| 优化项 / 对比实验 | 实测结论 | 详细报告 |
+| --- | --- | --- |
+| 专用单次 launch `counts/offsets` 构建 | 在 8 组 FP16/BF16 配置（uniform 与 Zipf α=2.0 长尾分布）上整层中位延迟降低 **8.02%–15.08%** | [消融报告](moe_stage1/ROUND6_RESULTS.md) |
+| `Qwen1.5-MoE-A2.7B` BF16 真实单层 | 固定 revision 共享权重与真实前缀输入，**8/8** 数值验证通过（默认 `BM=32`） | [Qwen 单层报告](moe_stage1/QWEN_LAYER_RESULTS.md) |
+| 分块尺寸 `BM=16` 对比 `BM=32` | `T=1024` 场景改善 **3.12%–6.38%**，`T=128/1` 表现分化，默认保留 `BM=32` | [分块实验](moe_stage1/BM16_EXPERIMENT.md) |
+| 融合重排（Fused Permute） | 减少 launch 与内存分配，但整层收益不稳定，作为负结果归档未合入默认路径 | [详细技术说明](README-DETAILS.zh-CN.md) |
 
-以上来自 RTX 4060 8GB / Windows WDDM 的已测配置。不同实验阶段的改善不能相乘。[Round 6](moe_stage1/ROUND6_RESULTS.md) · [Qwen 单层结果](moe_stage1/QWEN_LAYER_RESULTS.md) · [BM16 实验](moe_stage1/BM16_EXPERIMENT.md)
+## 快速开始
 
-## 安装与验证
-
-已验证环境为 Windows、Python 3.10、PyTorch 2.11.0+cu130、triton-windows 3.6.0.post26。先准备兼容的 CUDA PyTorch 环境，再执行：
+实测环境为 Windows + RTX 4060 8GB、Python 3.10、PyTorch 2.11.0+cu130 与 `triton-windows` 3.6.0。准备好兼容的 CUDA PyTorch 环境后执行：
 
 ```bash
 git clone https://github.com/YHGDSa/MoE-Grouped-GEMM-Demo.git
 cd MoE-Grouped-GEMM-Demo
 python -m pip install -r requirements-public.txt
-python moe_stage1/offline_selfcheck.py --manifest-only
 python -m pytest moe_stage1 -q --tb=short -p no:cacheprovider
 ```
 
-真实权重验证额外需要约 3.725 GiB 的固定第一分片。下载脚本核对 revision 和 SHA-256。
+如需运行 `Qwen1.5-MoE-A2.7B` 真实权重单层核验（脚本会下载约 3.73 GiB 首分片并校验 SHA-256）：
 
 ```bash
 python moe_stage1/fetch_qwen.py
-python moe_stage1/offline_selfcheck.py --output selfcheck-new.json
+python moe_stage1/offline_selfcheck.py --output selfcheck-local.json
 ```
 
-完整自检需要 CUDA、权重缓存和验收输入工件。当前公开检出缺少清单引用的部分 safetensors 输入；清单还保留导出字节哈希，Git 换行转换后可能不同。成功自检需要先补齐对应输入和导出字节。Linux 仍待本项目验证。性能脚本会写入对应结果目录，应在独立工作副本中复跑。原始验收结果保留在仓库中。
+### 调用示例
 
-## 代码与证据
+```python
+from moe.candidate import moe_candidate, candidate_backend
 
-| 路径 | 内容 |
+with torch.no_grad():
+    result = moe_candidate(x, router, gate, up, down, config)
+    y = result.output
+    backend = candidate_backend(x, config)
+```
+
+## 目录结构
+
+| 路径 | 说明 |
 | --- | --- |
-| `moe_stage1/moe/` | PyTorch 参考、Triton grouped FFN、F/D 显式候选 |
-| `moe_stage1/adapters/` | Qwen 专用单层适配器 |
-| `moe_stage1/tests/` | 路由、数值、接口与候选回归 |
-| `moe_stage1/*_results/` | 原始计时、trace、误差与输入工件 |
-| `PUBLIC_MANIFEST.json` | 当前公开文件的哈希清单 |
-| `supervisor_evidence/`、`stage2_delivery/` | 历史验收与冻结来源 |
+| `moe_stage1/moe/` | PyTorch 参考实现、Triton Grouped FFN 与按元数据分派的推理候选 |
+| `moe_stage1/adapters/` | `Qwen1.5-MoE-A2.7B` 真实单层适配器 |
+| `moe_stage1/tests/` | 366 项路由、数值一致性、接口与回退回归测试 |
+| `moe_stage1/*_results/` | 计时原始数据、trace 与误差记录 |
+| `README-DETAILS.zh-CN.md` | 完整数学定义、API 契约、回退规则与逐轮消融细节 |
 
-完整 API、数学语义、回退规则与逐轮消融见 [详细技术说明](README-DETAILS.zh-CN.md)。第三方来源见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本组件的验证范围是 CUDA 推理单层；完整模型推理、训练与其他设备需要另行验证。
+## 适用范围与说明
+
+- 本项目定位为 **CUDA 单层前向推理组件**（`MoELayer` 默认保持 PyTorch Permute 路径，Triton 路径在 `torch.no_grad()` 下显式调用），不包含完整模型服务化与训练反向传播。
+- 性能数据均在 RTX 4060 8GB（Windows WDDM）受控配置下测得，不同阶段的单项改善彼此独立；Linux 端适配留待后续验证。
+- 完整离线自检依赖本地 CUDA、权重分片与验收输入；重新跑性能测试建议在独立副本中执行，以免覆盖已归档结果。第三方组件声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

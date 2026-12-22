@@ -6,6 +6,15 @@ A PyTorch and Triton sparse Mixture-of-Experts (MoE) inference component. It imp
 
 ![MoE routing, permutation, grouped FFN, and weighted merge](docs/assets/flow.svg)
 
+## Latest Progress — 2026-12-22
+
+Research has progressed through Stage7. See the [Stage3–7 progress report (Chinese)](docs/PROGRESS-2026-12-22.zh-CN.md) for results, local evidence locators, and limitations.
+
+- **Full-model FP32 validation:** Granite 24-layer integration passed the recorded English/Chinese logits/cache and 64-token greedy checks on RTX 4060 8GB. Full BF16 generation remains unaccepted under the original numerical gate.
+- **Scheduling ablation:** The Stage6 candidate passed correctness checks but slowed T1 by about 3%–4% across three processes; it was not promoted.
+- **Bounded Stage7 result:** Disabling extra uninitialized-memory filling reduced wall latency by **19.3%–26.3%** for a fixed BF16 T1 MoE block across three independent processes, with bitwise-equal outputs and deterministic algorithms enabled. This is not a measured full-model throughput gain; defaults remain unchanged.
+- This update publishes progress documentation. Stage3–7 source and raw artifacts are not included; the quick start below still targets the existing public single-layer delivery. Cross-shape fill coverage and full-model timing A/B remain pending.
+
 ## Key Highlights & Benchmark Results
 
 - **Triton Grouped GEMM FFN**: Processes variable token counts per expert within a single kernel launch per projection, handling empty experts, non-divisible tiles, and FP32 accumulation.

@@ -2,6 +2,13 @@
 
 # MoE Grouped GEMM
 
+> [!IMPORTANT]
+> **项目已演进并发布正式工程包 → [`YHGDSa/ai-infra-moe` (v0.2.0)](https://github.com/YHGDSa/ai-infra-moe)**
+>
+> 完整的 24 层整模型推理优化与标准 Python 包交付已迁移至新仓库 **[`YHGDSa/ai-infra-moe`](https://github.com/YHGDSa/ai-infra-moe)** —— 包含 **`T=1` Fused Grouped GEMV**、**`StaticCache` CUDA Graph** 与无损 **`W_bf16(experts) / A_fp32`** 混合存储，在单卡 RTX 4060 8GB 上实现 **`8.21–8.23 ms/token`（约 121.7 tok/s）**、运行峰值显存仅 **`2.91 GiB`**、保持严格 FP32 数值精度，并配备 162 项分层测试与 CI。
+>
+> 本仓库作为 **Stage 2 单层消融与 Qwen1.5-MoE-A2.7B 真实单层验证** 的历史归档原样保留。
+
 基于 PyTorch 与 Triton 的稀疏混合专家（MoE）单层推理优化组件。项目完整实现路由选择、token 重排、单次 kernel launch 覆盖多专家的 Grouped FFN（`gate` / `up` / `down` 投影与 FP32 累加）以及加权聚合，并围绕启动开销、索引构建与 GEMM 分块尺寸开展系统消融评测。
 
 ![MoE 路由、重排、分组 FFN 与加权合并流程](docs/assets/flow.svg)

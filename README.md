@@ -2,6 +2,13 @@
 
 # MoE Grouped GEMM
 
+> [!IMPORTANT]
+> **Active Engineering Successor → [`YHGDSa/ai-infra-moe` (v0.2.0)](https://github.com/YHGDSa/ai-infra-moe)**
+>
+> Full-model inference optimization and packaging have moved to the new standalone repository **[`YHGDSa/ai-infra-moe`](https://github.com/YHGDSa/ai-infra-moe)** — featuring a clean zero-dependency Python package, **`T=1` Fused Grouped GEMV**, **`StaticCache` CUDA Graph**, and lossless **`W_bf16(experts) / A_fp32`** mixed storage on RTX 4060 8GB (**`8.21–8.23 ms/token` / ~121.7 tok/s**, **`2.91 GiB`** peak VRAM, strict FP32 numerical fidelity, 162 layered tests & CI).
+>
+> This repository is preserved as the frozen **Stage 2 single-layer & Qwen1.5-MoE-A2.7B** research archive.
+
 A PyTorch and Triton sparse Mixture-of-Experts (MoE) inference component. It implements token routing, permutation, single-launch grouped FFN computation (`gate` / `up` / `down` projections with FP32 accumulation), and weighted scatter-merge, paired with controlled micro-architectural ablations on launch overhead, index construction, and GEMM tile sizing.
 
 ![MoE routing, permutation, grouped FFN, and weighted merge](docs/assets/flow.svg)
